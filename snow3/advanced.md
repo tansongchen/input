@@ -1,6 +1,9 @@
 <script setup>
 import Window from '../components/Window.vue'
 
+const 输入注解一 = "sanpin:bgv";
+const 输入注解二 = "sanpin:bgv{Control+u}";
+
 const 输入定字一 = "sanpin:xxrr";
 const 输入定字二 = "sanpin:chww{Down}{Down}";
 
@@ -20,6 +23,10 @@ const 输入辅助码四 = "sanpin:xzi1e";
 </script>
 
 # 高级功能
+
+## Unicode 注解
+
+<!--@include: ../components/advanced.md#unicode-->
 
 ## 以词定字
 
@@ -57,7 +64,7 @@ const 输入辅助码四 = "sanpin:xzi1e";
 
 ## Unicode 码点输入
 
-本方案使用 `o` 引导，例如 `o4e00` 输入“一”、`o20000` 输入“𠀀”。
+本方案使用 `o` 引导，例如 `o4e00` 输入「一」、`o20000` 输入「𠀀」。
 
 <!--@include: ../components/advanced.md#unicode-input-->
 
@@ -85,7 +92,7 @@ const 输入辅助码四 = "sanpin:xzi1e";
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换“整句／顶功”模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择“📝 开启缓冲”直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

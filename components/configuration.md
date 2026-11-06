@@ -4,7 +4,7 @@
 
 基础单字词典为 `snow_pinyin.dict.yaml`。多字词库与雾凇拼音共享收词范围，分为 `snow_pinyin.base`、`snow_pinyin.ext`、`snow_pinyin.tencent`，另有用于个人词汇的 `snow_pinyin.user`。默认一起加载，词典编译后保存在 `build/` 中。
 
-单字读音遵循《通用规范汉字字典》。词语尽可能使用单字已有的读音，不记录弱化产生的轻声和连读变调，例如“知识”用 `zhi1 shi2`，“一个”用 `yi1 ge4`；部分专有名词允许专用读音。
+单字读音遵循《通用规范汉字字典》。词语尽可能使用单字已有的读音，不记录弱化产生的轻声和连读变调，例如「知识」用 `zhi1 shi2`，「一个」用 `yi1 ge4`；部分专有名词允许专用读音。
 
 <!-- #endregion word-sources -->
 

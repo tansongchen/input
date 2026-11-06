@@ -1,4 +1,15 @@
+<script setup>
+import Window from '../components/Window.vue'
+
+const 输入注解一 = "yipin:sgi{Release+s}{Release+g}{Release+i}";
+const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}";
+</script>
+
 # 高级功能
+
+## Unicode 注解
+
+<!--@include: ../components/advanced.md#unicode-->
 
 ## 标点与符号
 
@@ -25,7 +36,7 @@
 | --- | --- |
 | `jk`、`kl`、`jl`、`j;` | 选择当前项之后的第 1～4 项并确认（横排候选） |
 | `hk`、`hl` | 上一页、下一页 |
-| `jio` | 开启缓冲，重复操作保持开启 |
+| `jio` | 切换缓冲，再次操作关闭，与 `Control+j` 相同 |
 | `jkl` | 统计说明与本机各时段统计，命令为 `itj` |
 | `uio` | 各设备分列统计，命令为 `itjf` |
 | `m,.` | 所有设备合并统计，命令为 `itjh` |
@@ -34,7 +45,7 @@
 
 ## 输入统计
 
-并击 `jkl` 后选择“📖 统计功能说明”或需要的报告；并击 `uio`、`m,.` 分别查看各设备和所有设备合计。冰雪一拼的统计前缀为 `i`，这三组并击会直接生成完整命令。
+并击 `jkl` 后选择「📖 统计功能说明」或需要的报告；并击 `uio`、`m,.` 分别查看各设备和所有设备合计。冰雪一拼的统计前缀为 `i`，这三组并击会直接生成完整命令。
 
 <!--@include: ../components/advanced.md#statistics-->
 
@@ -56,7 +67,7 @@
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换“整句／顶功”模式。`Control+j` 或并击 `jio` 开启缓冲，重复操作保持开启；完整操作见[缓冲造词](./basic#缓冲造词)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 或并击 `jio` 切换缓冲，再次操作关闭；完整操作见[缓冲造词](./basic#缓冲造词)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

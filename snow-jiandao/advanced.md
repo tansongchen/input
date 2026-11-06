@@ -1,6 +1,12 @@
 <script setup>
 import Window from '../components/Window.vue'
 
+const 输入拆分一 = "jiandao:bgov";
+const 输入拆分二 = "jiandao:bgov{Control+t}";
+
+const 输入注解一 = "jiandao:bgov";
+const 输入注解二 = "jiandao:bgov{Control+u}";
+
 const 输入定字一 = "jiandao:xxrr";
 const 输入定字二 = "jiandao:chww{Down}{Down}";
 
@@ -16,6 +22,10 @@ const 输入脚本二 = "jiandao:o1234*5678";
 </script>
 
 # 高级功能
+
+## Unicode 注解
+
+<!--@include: ../components/advanced.md#unicode-->
 
 ## 以词定字
 
@@ -39,7 +49,7 @@ const 输入脚本二 = "jiandao:o1234*5678";
 
 ## Unicode 码点输入
 
-本方案使用 `o` 引导，例如 `o4e00` 输入“一”、`o20000` 输入“𠀀”。
+本方案使用 `o` 引导，例如 `o4e00` 输入「一」、`o20000` 输入「𠀀」。
 
 <!--@include: ../components/advanced.md#unicode-input-->
 
@@ -51,9 +61,12 @@ const 输入脚本二 = "jiandao:o1234*5678";
 
 ## 拆分与简词提示
 
-在 Rime 方案选单中开启“拆分”，单字候选的形码后会显示拆分部件。拼音反查时也会显示相应的形码和拆分，方便从字音学习形码。
+按 `Control+t` 切换拆分显示，也可在 Rime 方案选单中开启「拆分」。单字候选的形码后会显示拆分部件，再按一次恢复隐藏。拼音反查时也会显示相应的形码和拆分，方便从字音学习形码。
 
 输入一、二码时，候选还会提示可继续输入的 630 简词；输入较长的常规词码时，如果候选另有 630 简码，注释中会出现 `[630: 编码]`。可以用这些提示逐步熟悉简码，不需要一次背完整张词表。
+
+<Window :input="输入拆分一" />
+<Window :input="输入拆分二" />
 
 ## 笔画的地区字形
 
@@ -73,7 +86,7 @@ const 输入脚本二 = "jiandao:o1234*5678";
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换“整句／顶功”模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择“📝 开启缓冲”直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

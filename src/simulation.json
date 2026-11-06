@@ -32,6 +32,105 @@
     ],
     "selectedIndex": 0
   },
+  "jiandao:bgov": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bg 形 [ov]",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "ova"
+      },
+      {
+        "text": "病",
+        "comment": "ovvi"
+      },
+      {
+        "text": "禀",
+        "comment": "ovvv"
+      },
+      {
+        "text": "仌",
+        "comment": ""
+      },
+      {
+        "text": "仒",
+        "comment": ""
+      },
+      {
+        "text": "冫",
+        "comment": ""
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "jiandao:bgov{Control+t}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bg 形 [ov]",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "ova 丶一・水"
+      },
+      {
+        "text": "病",
+        "comment": "ovvi 丶一・一丨"
+      },
+      {
+        "text": "禀",
+        "comment": "ovvv 丶一・一一"
+      },
+      {
+        "text": "仌",
+        "comment": " "
+      },
+      {
+        "text": "仒",
+        "comment": " "
+      },
+      {
+        "text": "冫",
+        "comment": " "
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "jiandao:bgov{Control+u}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bg 形 [ov]",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "ova 51B0 CJK"
+      },
+      {
+        "text": "病",
+        "comment": "ovvi 75C5 CJK"
+      },
+      {
+        "text": "禀",
+        "comment": "ovvv 7980 CJK"
+      },
+      {
+        "text": "仌",
+        "comment": "4ECC CJK"
+      },
+      {
+        "text": "仒",
+        "comment": "4ED2 CJK"
+      },
+      {
+        "text": "冫",
+        "comment": "51AB CJK"
+      }
+    ],
+    "selectedIndex": 0
+  },
   "jiandao:bgxh": {
     "commit": "",
     "buffer": "",
@@ -1184,27 +1283,27 @@
     "candidates": [
       {
         "text": "札",
-        "comment": "pje"
+        "comment": "ya4 zha2 pje"
       },
       {
         "text": "朰",
-        "comment": ""
+        "comment": "wei4"
       },
       {
         "text": "𠀟",
-        "comment": "~a"
+        "comment": "han4"
       },
       {
         "text": "权",
-        "comment": "~o pvo"
+        "comment": "quan2 shu4 pvo"
       },
       {
         "text": "杩",
-        "comment": "~ae pma"
+        "comment": "ma3 ma4 pma"
       },
       {
         "text": "𣎹",
-        "comment": "~a"
+        "comment": "jiu1"
       }
     ],
     "selectedIndex": 0
@@ -1216,28 +1315,28 @@
     "unused": "",
     "candidates": [
       {
+        "text": "乙",
+        "comment": "jue2 yi3 yi4 zhe2 mle"
+      },
+      {
+        "text": "亅",
+        "comment": "jue2"
+      },
+      {
+        "text": "〇",
+        "comment": "ling2"
+      },
+      {
         "text": "这",
-        "comment": "w wyzi"
+        "comment": "zhe4 zhei1 zhei4 w wyzi"
       },
       {
         "text": "着",
-        "comment": "de dknm"
+        "comment": "zhao1 zhao2 zhe5 zhu4 zhuo2 de dknm"
       },
       {
         "text": "者",
-        "comment": "sqri"
-      },
-      {
-        "text": "折",
-        "comment": "ngxa"
-      },
-      {
-        "text": "遮",
-        "comment": "gckz"
-      },
-      {
-        "text": "哲",
-        "comment": "ngx ngxf"
+        "comment": "zhe3 sqri"
       }
     ],
     "selectedIndex": 0
@@ -2224,6 +2323,72 @@
     ],
     "selectedIndex": 0
   },
+  "sanpin:bgv": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bgv",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "ovia~"
+      },
+      {
+        "text": "并",
+        "comment": "ouvv~"
+      },
+      {
+        "text": "兵",
+        "comment": "uivi~"
+      },
+      {
+        "text": "槟",
+        "comment": "viuo~"
+      },
+      {
+        "text": "仌",
+        "comment": "uouo"
+      },
+      {
+        "text": "仒",
+        "comment": "uooo"
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "sanpin:bgv{Control+u}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bgv",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "ovia~ 51B0 CJK"
+      },
+      {
+        "text": "并",
+        "comment": "ouvv~ 5E76 CJK"
+      },
+      {
+        "text": "兵",
+        "comment": "uivi~ 5175 CJK"
+      },
+      {
+        "text": "槟",
+        "comment": "viuo~ 69DF CJK"
+      },
+      {
+        "text": "仌",
+        "comment": "uouo 4ECC CJK"
+      },
+      {
+        "text": "仒",
+        "comment": "uooo 4ED2 CJK"
+      }
+    ],
+    "selectedIndex": 0
+  },
   "sanpin:bgxh": {
     "commit": "",
     "buffer": "",
@@ -2851,6 +3016,10 @@
         "comment": "efv 山"
       },
       {
+        "text": "囂",
+        "comment": " "
+      },
+      {
         "text": "摮",
         "comment": "edu 手"
       },
@@ -2864,10 +3033,6 @@
       },
       {
         "text": "磽",
-        "comment": "eki 石"
-      },
-      {
-        "text": "礉",
         "comment": "eki 石"
       }
     ],
@@ -3154,6 +3319,72 @@
       {
         "text": "哲",
         "comment": "wee"
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "sipin:biei": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "biei",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "oeia~"
+      },
+      {
+        "text": "并",
+        "comment": "ouee~"
+      },
+      {
+        "text": "兵",
+        "comment": "uiei~"
+      },
+      {
+        "text": "槟",
+        "comment": "eiuo~"
+      },
+      {
+        "text": "仌",
+        "comment": "uouo"
+      },
+      {
+        "text": "仒",
+        "comment": "uooo"
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "sipin:biei{Control+u}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "biei",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "oeia~ 51B0 CJK"
+      },
+      {
+        "text": "并",
+        "comment": "ouee~ 5E76 CJK"
+      },
+      {
+        "text": "兵",
+        "comment": "uiei~ 5175 CJK"
+      },
+      {
+        "text": "槟",
+        "comment": "eiuo~ 69DF CJK"
+      },
+      {
+        "text": "仌",
+        "comment": "uouo 4ECC CJK"
+      },
+      {
+        "text": "仒",
+        "comment": "uooo 4ED2 CJK"
       }
     ],
     "selectedIndex": 0
@@ -3449,8 +3680,8 @@
         "comment": "siee 王"
       },
       {
-        "text": "紡",
-        "comment": "sii 纟"
+        "text": "墦",
+        "comment": " "
       }
     ],
     "selectedIndex": 0
@@ -3586,6 +3817,14 @@
       }
     ],
     "selectedIndex": 0
+  },
+  "sipin:haK": {
+    "commit": "好了一好",
+    "buffer": "",
+    "prompt": "",
+    "unused": "",
+    "candidates": [],
+    "selectedIndex": -1
   },
   "sipin:ia": {
     "commit": "",
@@ -3900,11 +4139,11 @@
     "unused": "",
     "candidates": [
       {
-        "text": "2026年10月30日",
+        "text": "2026年11月06日",
         "comment": ""
       },
       {
-        "text": "2026-10-30",
+        "text": "2026-11-06",
         "comment": ""
       },
       {
@@ -3921,12 +4160,12 @@
     "unused": "",
     "candidates": [
       {
-        "text": "2026年10月30日14时52分33秒",
+        "text": "2026年11月06日15时43分39秒",
         "comment": ""
       },
       {
-        "text": "2026-10-30",
-        "comment": "14:52:33 "
+        "text": "2026-11-06",
+        "comment": "15:43:39 "
       },
       {
         "text": "rs",
@@ -3942,11 +4181,11 @@
     "unused": "",
     "candidates": [
       {
-        "text": "14时52分35秒",
+        "text": "15时43分40秒",
         "comment": ""
       },
       {
-        "text": "14:52:35",
+        "text": "15:43:40",
         "comment": ""
       },
       {
@@ -4070,6 +4309,10 @@
         "comment": "vaoi 山"
       },
       {
+        "text": "囂",
+        "comment": " "
+      },
+      {
         "text": "摮",
         "comment": "vouu 手"
       },
@@ -4079,10 +4322,6 @@
       },
       {
         "text": "磝",
-        "comment": "vie 石"
-      },
-      {
-        "text": "磽",
         "comment": "vie 石"
       }
     ],
@@ -4507,11 +4746,11 @@
         "comment": "mau 马"
       },
       {
-        "text": "寘",
-        "comment": "muoe 宀"
+        "text": "𬃊",
+        "comment": " "
       },
       {
-        "text": "實",
+        "text": "寘",
         "comment": "muoe 宀"
       }
     ],
@@ -4716,6 +4955,72 @@
     ],
     "selectedIndex": 0
   },
+  "yipin:jio{Release+j}{Release+i}{Release+o}:jio{Release+j}{Release+i}{Release+o}:sgi{Release+s}{Release+g}{Release+i}:drm{Release+d}{Release+r}{Release+m}": {
+    "commit": "冰",
+    "buffer": "",
+    "prompt": "xue3",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "雪",
+        "comment": "📌 'v 雨"
+      },
+      {
+        "text": "鳕",
+        "comment": "'v 鱼"
+      },
+      {
+        "text": "彐",
+        "comment": " "
+      },
+      {
+        "text": "樰",
+        "comment": " "
+      },
+      {
+        "text": "膤",
+        "comment": " "
+      },
+      {
+        "text": "艝",
+        "comment": " "
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "yipin:jio{Release+j}{Release+i}{Release+o}:sgi{Release+s}{Release+g}{Release+i}:drm{Release+d}{Release+r}{Release+m}": {
+    "commit": "",
+    "buffer": "冰",
+    "prompt": "xue3",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "雪",
+        "comment": "📌 'v 雨"
+      },
+      {
+        "text": "鳕",
+        "comment": "'v 鱼"
+      },
+      {
+        "text": "彐",
+        "comment": " "
+      },
+      {
+        "text": "樰",
+        "comment": " "
+      },
+      {
+        "text": "膤",
+        "comment": " "
+      },
+      {
+        "text": "艝",
+        "comment": " "
+      }
+    ],
+    "selectedIndex": 0
+  },
   "yipin:sgi{Release+s}{Release+g}{Release+i}": {
     "commit": "",
     "buffer": "",
@@ -4778,6 +5083,39 @@
       {
         "text": "仌",
         "comment": " "
+      }
+    ],
+    "selectedIndex": 0
+  },
+  "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bing1",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "📌 sju 水 51B0 CJK"
+      },
+      {
+        "text": "兵",
+        "comment": "b 八 5175 CJK"
+      },
+      {
+        "text": "并",
+        "comment": "b 丷 5E76 CJK"
+      },
+      {
+        "text": "槟",
+        "comment": "L 木 69DF CJK"
+      },
+      {
+        "text": "仌",
+        "comment": "  4ECC CJK"
+      },
+      {
+        "text": "仒",
+        "comment": "  4ED2 CJK"
       }
     ],
     "selectedIndex": 0

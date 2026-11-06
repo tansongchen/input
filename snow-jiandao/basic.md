@@ -103,7 +103,7 @@ const 输入后移二 = "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon
 
 <!--@include: ../components/basic.md#buffer-->
 
-也可以在没有编码时输入 `o`，选择“📝 开启缓冲”进入同一模式。选择此命令不会上屏文字；取消候选不会开启缓冲，再次选择只会保持开启。
+也可以在没有编码时输入 `o`，选择「📝 开启缓冲」进入同一模式。选择此命令不会上屏文字；取消候选不会开启缓冲，再次选择只会保持开启。
 
 <Window input="jiandao:o" />
 

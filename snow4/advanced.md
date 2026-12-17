@@ -4,7 +4,7 @@ import Window from '../components/Window.vue'
 const 输入略码K = "sipin:haK";
 
 const 输入注解一 = "sipin:biei";
-const 输入注解二 = "sipin:biei{Control+u}";
+const 输入注解二 = "sipin:biei{Control+q}";
 
 const 输入定字一 = "sipin:xxrr";
 const 输入定字二 = "sipin:csuiai{Down}{Down}";
@@ -109,7 +109,9 @@ const 输入辅助码六 = "sipin:fa1s";
 
 ## 编辑与切换
 
-`Control` 在键盘上通常标为 `Ctrl` 或 `⌃`。有编码时，可用 `Control+p/n/b/f` 代替上、下、左、右，`Control+a/e` 移到开头或末尾，`Control+h` 退格，`Control+d` 删除，`Control+g` 取消当前输入。
+<!--@include: ../components/shortcuts.md#help-->
+
+<!--@include: ../components/shortcuts.md#editing-->
 
 | 操作 | 按键 |
 | --- | --- |
@@ -119,7 +121,7 @@ const 输入辅助码六 = "sipin:fa1s";
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+b` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

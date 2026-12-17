@@ -7,27 +7,27 @@
     "candidates": [
       {
         "text": "这",
-        "comment": "fe qw qw ovoa 丶一・丶乙"
+        "comment": "qe qw qw OvOa 丶一・丶乙"
       },
       {
         "text": "着",
-        "comment": "fz fz fe qj fl ouia 丶丿・丨乙"
+        "comment": "qz qz qe qj fl OuIa 丶丿・丨乙"
       },
       {
         "text": "者",
-        "comment": "fe uooi 十・日"
+        "comment": "qe UoOi 十・日"
       },
       {
         "text": "折",
-        "comment": "ee tk fe fe iuuu 手・丿丿"
+        "comment": "ee tk qe qe IuUu 手・丿丿"
       },
       {
         "text": "遮",
-        "comment": "fe fe ovoa 丶一・丶乙"
+        "comment": "qe qe OvOa 丶一・丶乙"
       },
       {
         "text": "哲",
-        "comment": "fe iuo 手・口"
+        "comment": "qe IuOo 手・口"
       }
     ],
     "selectedIndex": 0
@@ -35,20 +35,20 @@
   "jiandao:bgov": {
     "commit": "",
     "buffer": "",
-    "prompt": "bg 形 [ov]",
+    "prompt": "bg 形 Ov",
     "unused": "",
     "candidates": [
       {
         "text": "冰",
-        "comment": "ova"
+        "comment": "OvAa"
       },
       {
         "text": "病",
-        "comment": "ovvi"
+        "comment": "OvVi"
       },
       {
         "text": "禀",
-        "comment": "ovvv"
+        "comment": "OvVv"
       },
       {
         "text": "仌",
@@ -65,56 +65,23 @@
     ],
     "selectedIndex": 0
   },
-  "jiandao:bgov{Control+t}": {
+  "jiandao:bgov{Control+q}": {
     "commit": "",
     "buffer": "",
-    "prompt": "bg 形 [ov]",
+    "prompt": "bg 形 Ov",
     "unused": "",
     "candidates": [
       {
         "text": "冰",
-        "comment": "ova 丶一・水"
+        "comment": "OvAa 51B0 CJK"
       },
       {
         "text": "病",
-        "comment": "ovvi 丶一・一丨"
+        "comment": "OvVi 75C5 CJK"
       },
       {
         "text": "禀",
-        "comment": "ovvv 丶一・一一"
-      },
-      {
-        "text": "仌",
-        "comment": " "
-      },
-      {
-        "text": "仒",
-        "comment": " "
-      },
-      {
-        "text": "冫",
-        "comment": " "
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:bgov{Control+u}": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "bg 形 [ov]",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "冰",
-        "comment": "ova 51B0 CJK"
-      },
-      {
-        "text": "病",
-        "comment": "ovvi 75C5 CJK"
-      },
-      {
-        "text": "禀",
-        "comment": "ovvv 7980 CJK"
+        "comment": "OvVv 7980 CJK"
       },
       {
         "text": "仌",
@@ -131,6 +98,39 @@
     ],
     "selectedIndex": 0
   },
+  "jiandao:bgov{Control+s}": {
+    "commit": "",
+    "buffer": "",
+    "prompt": "bg 形 Ov",
+    "unused": "",
+    "candidates": [
+      {
+        "text": "冰",
+        "comment": "OvAa 丶一・水"
+      },
+      {
+        "text": "病",
+        "comment": "OvVi 丶一・一丨"
+      },
+      {
+        "text": "禀",
+        "comment": "OvVv 丶一・一一"
+      },
+      {
+        "text": "仌",
+        "comment": " "
+      },
+      {
+        "text": "仒",
+        "comment": " "
+      },
+      {
+        "text": "冫",
+        "comment": " "
+      }
+    ],
+    "selectedIndex": 0
+  },
   "jiandao:bgxh": {
     "commit": "",
     "buffer": "",
@@ -139,27 +139,27 @@
     "candidates": [
       {
         "text": "冰雪",
-        "comment": "ov"
+        "comment": "形 O₁v₂"
       },
       {
         "text": "白沟泄洪",
-        "comment": "uaaa"
+        "comment": "形 A₂a₄"
       },
       {
         "text": "包裹性好",
-        "comment": "uooa"
+        "comment": "形 O₂a₄"
       },
       {
         "text": "不够喜欢",
-        "comment": "vuva"
+        "comment": "形 U₂a₄"
       },
       {
         "text": "不过幸好",
-        "comment": "vvva"
+        "comment": "形 V₂a₄"
       },
       {
         "text": "包裹性和支撑性",
-        "comment": "uoouuio"
+        "comment": "形 I₆o₇"
       }
     ],
     "selectedIndex": 0
@@ -167,37 +167,37 @@
   "jiandao:bgxho": {
     "commit": "",
     "buffer": "",
-    "prompt": "b g x h 形 [o]",
+    "prompt": "b g x h 形 O",
     "unused": "",
     "candidates": [
       {
-        "text": "被关小黑屋",
-        "comment": "ooiia"
+        "text": "包裹性好",
+        "comment": "形 A₄"
       },
       {
         "text": "冰雪",
-        "comment": "ov"
+        "comment": "形 V₂"
       },
       {
         "text": "并",
-        "comment": "ouvv"
+        "comment": "OuVv"
       },
       {
         "text": "病",
-        "comment": "ovvi"
+        "comment": "OvVi"
       },
       {
         "text": "冰",
-        "comment": "ova"
+        "comment": "OvAa"
       },
       {
         "text": "炳",
-        "comment": "ouvi"
+        "comment": "OuVi"
       }
     ],
     "selectedIndex": 0
   },
-  "jiandao:bmms{Control+semicolon}": {
+  "jiandao:bmms{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "bm ms",
@@ -205,27 +205,27 @@
     "candidates": [
       {
         "text": "编码",
-        "comment": "📌 av"
+        "comment": "📌 形 A₁v₂"
       },
       {
         "text": "便骂",
-        "comment": "io"
+        "comment": "形 I₁o₂"
       },
       {
         "text": "避免磨损",
-        "comment": "auoi"
+        "comment": "形 U₂i₄"
       },
       {
         "text": "表面磨损",
-        "comment": "vvoi"
+        "comment": "形 V₂i₄"
       },
       {
         "text": "吡美莫司",
-        "comment": "ooia"
+        "comment": "形 O₂a₄"
       },
       {
         "text": "变",
-        "comment": "ovao"
+        "comment": "OvAo"
       }
     ],
     "selectedIndex": 0
@@ -238,27 +238,27 @@
     "candidates": [
       {
         "text": "才为",
-        "comment": "vo"
+        "comment": "形 V₁o₂"
       },
       {
         "text": "财位",
-        "comment": "ai"
+        "comment": "形 A₁i₂"
       },
       {
         "text": "采薇",
-        "comment": "ui"
+        "comment": "形 U₁i₂"
       },
       {
         "text": "财委",
-        "comment": "au"
-      },
-      {
-        "text": "策划威望",
-        "comment": "uvvo"
+        "comment": "形 A₁u₂"
       },
       {
         "text": "才",
-        "comment": "viu"
+        "comment": "ViUu 630: cV"
+      },
+      {
+        "text": "猜",
+        "comment": "UaVv 630: cU"
       }
     ],
     "selectedIndex": 2
@@ -271,7 +271,7 @@
     "candidates": [
       {
         "text": "输入法",
-        "comment": "vua"
+        "comment": ""
       }
     ],
     "selectedIndex": 0
@@ -284,27 +284,27 @@
     "candidates": [
       {
         "text": "事实",
-        "comment": "vo"
+        "comment": "形 V₁o₂ 630: eOo"
       },
       {
         "text": "实施",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "试试",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "实时",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "适时",
-        "comment": "uo"
+        "comment": "形 U₁o₂"
       },
       {
         "text": "时时",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       }
     ],
     "selectedIndex": 0
@@ -312,24 +312,24 @@
   "jiandao:ekekio": {
     "commit": "",
     "buffer": "",
-    "prompt": "ek ek 形 [io]",
+    "prompt": "ek ek 形 Io",
     "unused": "",
     "candidates": [
       {
         "text": "史诗",
-        "comment": "io"
+        "comment": ""
       },
       {
         "text": "史实",
-        "comment": "io"
+        "comment": ""
       },
       {
         "text": "食",
-        "comment": "ioav"
+        "comment": "IoAv"
       },
       {
         "text": "铈",
-        "comment": "ioov"
+        "comment": "IoOv"
       },
       {
         "text": "乭",
@@ -350,123 +350,27 @@
     "candidates": [
       {
         "text": "史诗",
-        "comment": "io"
+        "comment": "形 I₁o₂"
       },
       {
         "text": "事实",
-        "comment": "vo"
+        "comment": "形 V₁o₂ 630: eOo"
       },
       {
         "text": "实施",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "试试",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "实时",
-        "comment": "oo"
+        "comment": "形 O₁o₂"
       },
       {
         "text": "适时",
-        "comment": "uo"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:fhrm": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "f h r m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "中华人民",
-        "comment": "iiia"
-      },
-      {
-        "text": "繁华如梦",
-        "comment": "uiav"
-      },
-      {
-        "text": "风和日美",
-        "comment": "uuoo"
-      },
-      {
-        "text": "中华人民共和国",
-        "comment": "iiiavui"
-      },
-      {
-        "text": "折合人民币",
-        "comment": "iiiau"
-      },
-      {
-        "text": "中华人民共和国主席",
-        "comment": "iiiavuioo"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:fhrmiiiavui": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "f h r m 形 [iiiavui]",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "中华人民共和国土地管理法",
-        "comment": "iiiavuivvuva"
-      },
-      {
-        "text": "中华人民共和国国务院",
-        "comment": "iiiavuiiua"
-      },
-      {
-        "text": "中华人民共和国道路交通安全法",
-        "comment": "iiiavuioooaoia"
-      },
-      {
-        "text": "中华人民共和国证券法",
-        "comment": "iiiavuiooa"
-      },
-      {
-        "text": "中华人民共和国主席",
-        "comment": "iiiavuioo"
-      },
-      {
-        "text": "中华人民共和国",
-        "comment": "iiiavui"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:gc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "gc",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "刚才",
-        "comment": "📍 iv"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:gc{Control+apostrophe}ljhev {Control+apostrophe}gc": {
-    "commit": "垃圾回收",
-    "buffer": "",
-    "prompt": "gc",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "刚才",
-        "comment": "📍 iv"
-      },
-      {
-        "text": "垃圾回收",
-        "comment": "📍 vvia"
+        "comment": "形 U₁o₂"
       }
     ],
     "selectedIndex": 0
@@ -504,7 +408,7 @@
     ],
     "selectedIndex": 0
   },
-  "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}": {
+  "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}": {
     "commit": "",
     "buffer": "",
     "prompt": "jm dz",
@@ -512,32 +416,32 @@
     "candidates": [
       {
         "text": "见到",
-        "comment": "📌 iv"
+        "comment": "📌 形 I₁v₂"
       },
       {
         "text": "剪刀",
-        "comment": "📌 oa"
+        "comment": "📌 形 O₁a₂"
       },
       {
         "text": "捡到",
-        "comment": "iv"
+        "comment": "形 I₁v₂"
       },
       {
         "text": "减到",
-        "comment": "ov"
+        "comment": "形 O₁v₂"
       },
       {
         "text": "尖刀",
-        "comment": "ia"
+        "comment": "形 I₁a₂"
       },
       {
         "text": "剑道",
-        "comment": "io"
+        "comment": "形 I₁o₂"
       }
     ],
     "selectedIndex": 0
   },
-  "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}{Control+bracketright}": {
+  "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}{Control+bracketright}": {
     "commit": "",
     "buffer": "",
     "prompt": "jm dz",
@@ -545,27 +449,27 @@
     "candidates": [
       {
         "text": "剪刀",
-        "comment": "📌 oa"
+        "comment": "📌 形 O₁a₂"
       },
       {
         "text": "见到",
-        "comment": "📌 iv"
+        "comment": "📌 形 I₁v₂"
       },
       {
         "text": "捡到",
-        "comment": "iv"
+        "comment": "形 I₁v₂"
       },
       {
         "text": "减到",
-        "comment": "ov"
+        "comment": "形 O₁v₂"
       },
       {
         "text": "尖刀",
-        "comment": "ia"
+        "comment": "形 I₁a₂"
       },
       {
         "text": "剑道",
-        "comment": "io"
+        "comment": "形 I₁o₂"
       }
     ],
     "selectedIndex": 1
@@ -578,159 +482,10 @@
     "candidates": [
       {
         "text": "科学发展观",
-        "comment": "uoaaa"
-      },
-      {
-        "text": "科学发展观为指导",
-        "comment": "uoaaaoia"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:kfc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k f c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "控制层",
-        "comment": "iua"
-      },
-      {
-        "text": "开封菜",
-        "comment": "vvi"
-      },
-      {
-        "text": "铠装层",
-        "comment": "ioa"
-      },
-      {
-        "text": "看翡翠",
-        "comment": "iia"
-      },
-      {
-        "text": "看福彩",
-        "comment": "iou"
-      },
-      {
-        "text": "康复操",
-        "comment": "oui"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:kfc{Control+apostrophe}fkxqS Vw 50{Control+apostrophe}kfc": {
-    "commit": "疯狂星期四我",
-    "buffer": "",
-    "prompt": "kfc",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "疯狂星期四V我50",
-        "comment": "📍 ouoviu"
-      },
-      {
-        "text": "控制层",
-        "comment": "iua"
-      },
-      {
-        "text": "开封菜",
-        "comment": "vvi"
-      },
-      {
-        "text": "铠装层",
-        "comment": "ioa"
-      },
-      {
-        "text": "看翡翠",
-        "comment": "iia"
-      },
-      {
-        "text": "看福彩",
-        "comment": "iou"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:kxfq": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k x f q",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "科学发展",
-        "comment": "uoaa"
-      },
-      {
-        "text": "科学执政",
-        "comment": "uoiv"
-      },
-      {
-        "text": "开学之前",
-        "comment": "vooo"
-      },
-      {
-        "text": "科学发展观",
-        "comment": "uoaaa"
-      },
-      {
-        "text": "科协副主席",
-        "comment": "uuvoo"
-      },
-      {
-        "text": "科学发展观为指导",
-        "comment": "uoaaaoia"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:kxfqG": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k x f q g",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "科学发展观",
         "comment": ""
       },
       {
         "text": "科学发展观为指导",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:kxfquoaaa": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k x f q 形 [uoaaa]",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "科学发展观为指导",
-        "comment": "uoaaaoia"
-      },
-      {
-        "text": "科学发展观",
-        "comment": "uoaaa"
-      },
-      {
-        "text": "劻",
-        "comment": ""
-      },
-      {
-        "text": "匩",
-        "comment": ""
-      },
-      {
-        "text": "恇",
-        "comment": ""
-      },
-      {
-        "text": "硄",
         "comment": ""
       }
     ],
@@ -811,40 +566,6 @@
     ],
     "selectedIndex": 0
   },
-  "jiandao:sxwjvv": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "s x w j 形 [vv]",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "三下五除二",
-        "comment": "vvvav"
-      },
-      {
-        "text": "三二五九",
-        "comment": "vvvu"
-      },
-      {
-        "text": "三二五九年",
-        "comment": "vvvuu"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:sxwjvvvav": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "s x w j 形 [vvvav]",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "三下五除二",
-        "comment": "vvvav"
-      }
-    ],
-    "selectedIndex": 0
-  },
   "jiandao:uviuoa": {
     "commit": "",
     "buffer": "",
@@ -899,27 +620,27 @@
     "candidates": [
       {
         "text": "形貌",
-        "comment": "vu"
+        "comment": "形 V₁u₂"
       },
       {
         "text": "姓毛",
-        "comment": "au"
+        "comment": "形 A₁u₂"
       },
       {
         "text": "姓茅",
-        "comment": "ai"
+        "comment": "形 A₁i₂"
       },
       {
         "text": "性感妹子",
-        "comment": "ovaa"
+        "comment": "形 V₂a₄"
       },
       {
         "text": "修改名字",
-        "comment": "iauo"
+        "comment": "形 A₂o₄"
       },
       {
         "text": "西沟满族乡",
-        "comment": "vaaoa"
+        "comment": "形 O₄a₅"
       }
     ],
     "selectedIndex": 0
@@ -927,12 +648,12 @@
   "jiandao:xgmzoi": {
     "commit": "",
     "buffer": "",
-    "prompt": "xg 形 [oi]",
+    "prompt": "xg 形 Oi",
     "unused": "",
     "candidates": [
       {
         "text": "星",
-        "comment": "oiuv"
+        "comment": "OiUv"
       },
       {
         "text": "垶",
@@ -960,20 +681,20 @@
   "jiandao:xgmzoi ua": {
     "commit": "",
     "buffer": "星",
-    "prompt": "mz 形 [ua]",
+    "prompt": "mz 形 Ua",
     "unused": "",
     "candidates": [
       {
+        "text": "卯",
+        "comment": "UaAi"
+      },
+      {
         "text": "猫",
-        "comment": "uaii"
+        "comment": "UaIi"
       },
       {
         "text": "贸",
-        "comment": "uaao"
-      },
-      {
-        "text": "卯",
-        "comment": "uaai"
+        "comment": "UaAo"
       },
       {
         "text": "丣",
@@ -990,39 +711,6 @@
     ],
     "selectedIndex": 0
   },
-  "jiandao:xgmzoi ua  xgmz": {
-    "commit": "星猫",
-    "buffer": "",
-    "prompt": "xg mz",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "星猫",
-        "comment": "ou"
-      },
-      {
-        "text": "形貌",
-        "comment": "vu"
-      },
-      {
-        "text": "姓毛",
-        "comment": "au"
-      },
-      {
-        "text": "姓茅",
-        "comment": "ai"
-      },
-      {
-        "text": "性感妹子",
-        "comment": "ovaa"
-      },
-      {
-        "text": "修改名字",
-        "comment": "iauo"
-      }
-    ],
-    "selectedIndex": 0
-  },
   "jiandao:xxrr": {
     "commit": "",
     "buffer": "",
@@ -1031,27 +719,27 @@
     "candidates": [
       {
         "text": "熙熙攘攘",
-        "comment": "vvii"
+        "comment": "形 V₂i₄"
       },
       {
         "text": "熙熙融融",
-        "comment": "vvvv"
+        "comment": "形 V₂v₄"
       },
       {
         "text": "喧嚣扰攘",
-        "comment": "ooii"
+        "comment": "形 O₂i₄"
       },
       {
         "text": "细细软软",
-        "comment": "aavv"
+        "comment": "形 A₂v₄"
       },
       {
         "text": "纤细柔弱",
-        "comment": "aaaa"
+        "comment": "形 A₂a₄"
       },
       {
         "text": "香香软软",
-        "comment": "uuvv"
+        "comment": "形 U₂v₄"
       }
     ],
     "selectedIndex": 0
@@ -1064,32 +752,32 @@
     "candidates": [
       {
         "text": "因此",
-        "comment": "ii"
+        "comment": "形 I₁i₂ 630: yIv"
       },
       {
         "text": "印次",
-        "comment": "uo"
+        "comment": "形 U₁o₂"
       },
       {
         "text": "淫词",
-        "comment": "ao"
+        "comment": "形 A₁o₂"
       },
       {
         "text": "一般参考",
-        "comment": "vuau"
+        "comment": "形 U₂u₄"
       },
       {
         "text": "一般存款",
-        "comment": "vuvv"
+        "comment": "形 U₂v₄"
       },
       {
         "text": "一般存款账户",
-        "comment": "vuvvao"
+        "comment": "形 A₅o₆"
       }
     ],
     "selectedIndex": 0
   },
-  "jiandao:ybck{Control+semicolon}": {
+  "jiandao:ybck{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "yb ck",
@@ -1097,27 +785,27 @@
     "candidates": [
       {
         "text": "因此",
-        "comment": "📌 ii"
+        "comment": "📌 形 I₁i₂ 630: yIv"
       },
       {
         "text": "印次",
-        "comment": "uo"
+        "comment": "形 U₁o₂"
       },
       {
         "text": "淫词",
-        "comment": "ao"
+        "comment": "形 A₁o₂"
       },
       {
         "text": "一般参考",
-        "comment": "vuau"
+        "comment": "形 U₂u₄"
       },
       {
         "text": "一般存款",
-        "comment": "vuvv"
+        "comment": "形 U₂v₄"
       },
       {
         "text": "一般存款账户",
-        "comment": "vuvvao"
+        "comment": "形 A₅o₆"
       }
     ],
     "selectedIndex": 0
@@ -1130,12 +818,12 @@
     "candidates": [
       {
         "text": "自行车",
-        "comment": "uuv"
+        "comment": ""
       }
     ],
     "selectedIndex": 0
   },
-  "jiandao:{Control+j}bgxherf": {
+  "jiandao:{Control+b}bgxherf": {
     "commit": "",
     "buffer": "冰雪",
     "prompt": "e r f",
@@ -1143,32 +831,32 @@
     "candidates": [
       {
         "text": "输入法",
-        "comment": "vua"
+        "comment": "形 U₂a₃"
       },
       {
         "text": "受让方",
-        "comment": "uoo"
+        "comment": "形 O₂o₃"
       },
       {
         "text": "双人房",
-        "comment": "aio"
+        "comment": "形 I₂o₃"
       },
       {
         "text": "收入者",
-        "comment": "auu"
+        "comment": "形 U₂u₃"
       },
       {
         "text": "杀人犯",
-        "comment": "uiu"
+        "comment": "形 I₂u₃"
       },
       {
         "text": "杀人者",
-        "comment": "uiu"
+        "comment": "形 I₂u₃"
       }
     ],
     "selectedIndex": 0
   },
-  "jiandao:{Control+j}bgxherf ": {
+  "jiandao:{Control+b}bgxherf ": {
     "commit": "",
     "buffer": "冰雪输入法",
     "prompt": "",
@@ -1176,101 +864,15 @@
     "candidates": [],
     "selectedIndex": -1
   },
-  "jiandao:{Control+j}bgxherf  bxero": {
+  "jiandao:{Control+b}bgxherf  bxerF": {
     "commit": "冰雪输入法",
     "buffer": "",
-    "prompt": "b x e r 形 [o]",
+    "prompt": "b x e r f",
     "unused": "",
     "candidates": [
       {
         "text": "冰雪输入法",
-        "comment": "ovvua"
-      },
-      {
-        "text": "必须输入",
-        "comment": "ouvu"
-      },
-      {
-        "text": "𰻝",
         "comment": ""
-      },
-      {
-        "text": "𰻞",
-        "comment": ""
-      },
-      {
-        "text": "𱿗",
-        "comment": ""
-      },
-      {
-        "text": "𲁓",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:{Control+j}dlou lso xs2mr  dlxm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l x m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": "oov"
-      },
-      {
-        "text": "多线",
-        "comment": "ua"
-      },
-      {
-        "text": "多嫌",
-        "comment": "ua"
-      },
-      {
-        "text": "电力项目",
-        "comment": "iavi"
-      },
-      {
-        "text": "道路相目",
-        "comment": "oovi"
-      },
-      {
-        "text": "丢了性命",
-        "comment": "uaoi"
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "jiandao:{Control+j}wjv2ge2tyxb  wgtx": {
-    "commit": "5G通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "5G通信",
-        "comment": "ai"
-      },
-      {
-        "text": "朝贡体系",
-        "comment": "uviu"
-      },
-      {
-        "text": "传给他啊",
-        "comment": "iaio"
-      },
-      {
-        "text": "网格体系",
-        "comment": "iviu"
-      },
-      {
-        "text": "无感通行",
-        "comment": "vvau"
-      },
-      {
-        "text": "五个体系",
-        "comment": "viiu"
       }
     ],
     "selectedIndex": 0
@@ -1283,27 +885,27 @@
     "candidates": [
       {
         "text": "札",
-        "comment": "ya4 zha2 pje"
+        "comment": "ya4 zha2 pje ~ 木 6"
       },
       {
         "text": "朰",
-        "comment": "wei4"
+        "comment": "wei4 ~ 木 5"
       },
       {
         "text": "𠀟",
-        "comment": "han4"
+        "comment": "han4 ~ 木 马二"
       },
       {
         "text": "权",
-        "comment": "quan2 shu4 pvo"
+        "comment": "quan2 shu4 pvo ~ 木 又"
       },
       {
         "text": "杩",
-        "comment": "ma3 ma4 pma"
+        "comment": "ma3 ma4 pma ~ 木 马"
       },
       {
         "text": "𣎹",
-        "comment": "jiu1"
+        "comment": "jiu1 ~ 木 6 6"
       }
     ],
     "selectedIndex": 0
@@ -1316,32 +918,32 @@
     "candidates": [
       {
         "text": "乙",
-        "comment": "jue2 yi3 yi4 zhe2 mle"
+        "comment": "jue2 yi3 yi4 zhe2 mle ~ 5"
       },
       {
         "text": "亅",
-        "comment": "jue2"
+        "comment": "jue2 ~ 2"
       },
       {
         "text": "〇",
-        "comment": "ling2"
+        "comment": "ling2 ~ 6"
       },
       {
         "text": "这",
-        "comment": "zhe4 zhei1 zhei4 w wyzi"
+        "comment": "zhe4 zhei1 zhei4 w wyzi ~ 亠 乂 辶"
       },
       {
         "text": "着",
-        "comment": "zhao1 zhao2 zhe5 zhu4 zhuo2 de dknm"
+        "comment": "zhao1 zhao2 zhe5 zhu4 zhuo2 de dknm ~ 丷 1 夫三 目"
       },
       {
         "text": "者",
-        "comment": "zhe3 sqri"
+        "comment": "zhe3 sqri ~ 十 左字框 日"
       }
     ],
     "selectedIndex": 0
   },
-  "qingyun:bma{Control+semicolon}": {
+  "qingyun:bma{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "b ma",
@@ -1383,10 +985,6 @@
       {
         "text": "重复",
         "comment": ""
-      },
-      {
-        "text": "·",
-        "comment": ""
       }
     ],
     "selectedIndex": 0
@@ -1424,72 +1022,6 @@
     ],
     "selectedIndex": 5
   },
-  "qingyun:dna": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "d na",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "半",
-        "comment": "📌"
-      },
-      {
-        "text": "到那",
-        "comment": ""
-      },
-      {
-        "text": "但那",
-        "comment": ""
-      },
-      {
-        "text": "都拿",
-        "comment": ""
-      },
-      {
-        "text": "大牛",
-        "comment": ""
-      },
-      {
-        "text": "斗牛",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "qingyun:dna{Control+apostrophe}tyhtHS {Control+apostrophe}dna": {
-    "commit": "脱氧核糖核酸",
-    "buffer": "",
-    "prompt": "d na",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "半",
-        "comment": "📌"
-      },
-      {
-        "text": "脱氧核糖核酸",
-        "comment": "📍"
-      },
-      {
-        "text": "到那",
-        "comment": ""
-      },
-      {
-        "text": "但那",
-        "comment": ""
-      },
-      {
-        "text": "都拿",
-        "comment": ""
-      },
-      {
-        "text": "大牛",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "qingyun:dvme": {
     "commit": "",
     "buffer": "",
@@ -1498,11 +1030,11 @@
     "candidates": [
       {
         "text": "行",
-        "comment": "📌 dv"
+        "comment": "📌 dv ~ 彳 二 2"
       },
       {
         "text": "⾏",
-        "comment": ""
+        "comment": "~ 彳 二 2"
       },
       {
         "text": "大而美",
@@ -1523,7 +1055,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:dvme{Control+u}": {
+  "qingyun:dvme{Control+q}": {
     "commit": "",
     "buffer": "",
     "prompt": "d v me",
@@ -1531,11 +1063,11 @@
     "candidates": [
       {
         "text": "行",
-        "comment": "📌 dv 884C CJK"
+        "comment": "📌 dv ~ 彳 二 2 884C CJK"
       },
       {
         "text": "⾏",
-        "comment": "2F8F 部首"
+        "comment": "~ 彳 二 2 2F8F 部首"
       },
       {
         "text": "大而美",
@@ -1589,7 +1121,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:fhe{Control+semicolon}": {
+  "qingyun:fhe{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "f he",
@@ -1630,23 +1162,23 @@
     "candidates": [
       {
         "text": "吧",
-        "comment": "📌 fa"
+        "comment": "📌 fa ~ 口 巴三 6"
       },
       {
         "text": "邑",
-        "comment": "📌"
+        "comment": "📌 ~ 口 巴三 6"
       },
       {
         "text": "⾢",
-        "comment": ""
+        "comment": "~ 口 巴三 6"
       },
       {
         "text": "𧾹",
-        "comment": ""
+        "comment": "~ 口 止 6"
       },
       {
         "text": "𩇯",
-        "comment": ""
+        "comment": "~ 非 巴三 6"
       },
       {
         "text": "富民街",
@@ -1663,23 +1195,23 @@
     "candidates": [
       {
         "text": "邑",
-        "comment": "📌"
+        "comment": "📌 ~ 口 巴三 6"
       },
       {
         "text": "吧",
-        "comment": "📌 fa"
+        "comment": "📌 fa ~ 口 巴三 6"
       },
       {
         "text": "⾢",
-        "comment": ""
+        "comment": "~ 口 巴三 6"
       },
       {
         "text": "𧾹",
-        "comment": ""
+        "comment": "~ 口 止 6"
       },
       {
         "text": "𩇯",
-        "comment": ""
+        "comment": "~ 非 巴三 6"
       },
       {
         "text": "富民街",
@@ -1687,72 +1219,6 @@
       }
     ],
     "selectedIndex": 1
-  },
-  "qingyun:kfc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k f c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "开发出",
-        "comment": ""
-      },
-      {
-        "text": "空腹吃",
-        "comment": ""
-      },
-      {
-        "text": "咖啡茶",
-        "comment": ""
-      },
-      {
-        "text": "矿粉厂",
-        "comment": ""
-      },
-      {
-        "text": "开封城",
-        "comment": ""
-      },
-      {
-        "text": "开发成",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "qingyun:kfc{Control+apostrophe}fkxqS Vo50{Control+apostrophe}kfc": {
-    "commit": "疯狂星期四我",
-    "buffer": "",
-    "prompt": "k f c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "疯狂星期四V我50",
-        "comment": "📍"
-      },
-      {
-        "text": "开发出",
-        "comment": ""
-      },
-      {
-        "text": "空腹吃",
-        "comment": ""
-      },
-      {
-        "text": "咖啡茶",
-        "comment": ""
-      },
-      {
-        "text": "矿粉厂",
-        "comment": ""
-      },
-      {
-        "text": "开封城",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
   },
   "qingyun:set option !popping:h;y/siy/b/xep.y.": {
     "commit": "",
@@ -1795,11 +1261,11 @@
     "candidates": [
       {
         "text": "晶",
-        "comment": "rrri"
+        "comment": "rrri ~ 日 日 日"
       },
       {
         "text": "晿",
-        "comment": ""
+        "comment": "~ 日 日 日"
       },
       {
         "text": "日日日",
@@ -1811,11 +1277,11 @@
       },
       {
         "text": "昌",
-        "comment": "rri"
+        "comment": "rri ~ 日 日"
       },
       {
         "text": "昍",
-        "comment": ""
+        "comment": "~ 日 日"
       }
     ],
     "selectedIndex": 0
@@ -1873,15 +1339,15 @@
       },
       {
         "text": "朵",
-        "comment": "tpa"
+        "comment": "tpa ~ 几 木"
       },
       {
         "text": "凩",
-        "comment": ""
+        "comment": "~ 风省 木"
       },
       {
         "text": "几",
-        "comment": "to"
+        "comment": "to ~ 几"
       }
     ],
     "selectedIndex": 0
@@ -1960,7 +1426,7 @@
     "candidates": [
       {
         "text": "已",
-        "comment": "📌 yi"
+        "comment": "📌 yi ~ 已"
       },
       {
         "text": "1",
@@ -1968,24 +1434,24 @@
       },
       {
         "text": "一",
-        "comment": "📌 ke yi"
+        "comment": "📌 ke yi ~ 1"
       },
       {
         "text": "以",
-        "comment": "jgr. ji"
+        "comment": "jgr. ji ~ 6 4 人"
       },
       {
         "text": "亿",
-        "comment": "lle"
+        "comment": "lle ~ 亻 5"
       },
       {
         "text": "亦",
-        "comment": "who"
+        "comment": "who ~ 亠 亦字底"
       }
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}bxe? srfa2": {
+  "qingyun:{Control+b}bxe? srfa2": {
     "commit": "",
     "buffer": "冰雪输入法",
     "prompt": "",
@@ -1993,7 +1459,7 @@
     "candidates": [],
     "selectedIndex": -1
   },
-  "qingyun:{Control+j}bxe? srfa2 bxsrF": {
+  "qingyun:{Control+b}bxe? srfa2 bxsrF": {
     "commit": "冰雪输入法",
     "buffer": "",
     "prompt": "b x s r f",
@@ -2026,7 +1492,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}bxe? srfa{Down}": {
+  "qingyun:{Control+b}bxe? srfa{Down}": {
     "commit": "",
     "buffer": "冰雪",
     "prompt": "s r fa",
@@ -2059,40 +1525,7 @@
     ],
     "selectedIndex": 1
   },
-  "qingyun:{Control+j}fjggfnlkma2ppjg  dlmm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l m m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": ""
-      },
-      {
-        "text": "登录密码",
-        "comment": ""
-      },
-      {
-        "text": "𣧓",
-        "comment": ""
-      },
-      {
-        "text": "当了妈妈",
-        "comment": ""
-      },
-      {
-        "text": "到了妈妈",
-        "comment": ""
-      },
-      {
-        "text": "大林木命",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "qingyun:{Control+j}ppjg": {
+  "qingyun:{Control+b}ppjg": {
     "commit": "",
     "buffer": "",
     "prompt": "ppjg",
@@ -2125,7 +1558,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}ppjgkvna": {
+  "qingyun:{Control+b}ppjgkvna": {
     "commit": "",
     "buffer": "梦",
     "prompt": "kvna",
@@ -2158,7 +1591,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}ppjgkvnagnpa": {
+  "qingyun:{Control+b}ppjgkvnagnpa": {
     "commit": "",
     "buffer": "梦泽",
     "prompt": "gnpa",
@@ -2191,7 +1624,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}ppjgkvnagnpabw": {
+  "qingyun:{Control+b}ppjgkvnagnpabw": {
     "commit": "",
     "buffer": "梦泽闲",
     "prompt": "bw",
@@ -2224,7 +1657,7 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}ppjgkvnagnpabw  mzxk": {
+  "qingyun:{Control+b}ppjgkvnagnpabw  mzxk": {
     "commit": "梦泽闲客",
     "buffer": "",
     "prompt": "m z x k",
@@ -2257,39 +1690,6 @@
     ],
     "selectedIndex": 0
   },
-  "qingyun:{Control+j}wu2g.2lg lwo  wgtx": {
-    "commit": "5问通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "网格体系",
-        "comment": ""
-      },
-      {
-        "text": "无感通行",
-        "comment": ""
-      },
-      {
-        "text": "五个体系",
-        "comment": ""
-      },
-      {
-        "text": "外国同学",
-        "comment": ""
-      },
-      {
-        "text": "韦格替蜥",
-        "comment": ""
-      },
-      {
-        "text": "武功天下第一",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "sanpin:azhe": {
     "commit": "",
     "buffer": "",
@@ -2298,93 +1698,93 @@
     "candidates": [
       {
         "text": "这",
-        "comment": "feo qwv qwo"
+        "comment": "qea qwi qwa"
       },
       {
         "text": "着",
-        "comment": "fzv fzi fea qjo fli"
+        "comment": "qzi qzv qeo qja flv"
       },
       {
         "text": "者",
-        "comment": "feu"
+        "comment": "qeu"
       },
       {
         "text": "折",
-        "comment": "eei tki fev fei"
+        "comment": "eev tkv qei qev"
       },
       {
         "text": "遮",
-        "comment": "fev feu"
+        "comment": "qei qeu"
       },
       {
         "text": "哲",
-        "comment": "fei"
+        "comment": "qev"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:bgv": {
+  "sanpin:bgi": {
     "commit": "",
     "buffer": "",
-    "prompt": "bgv",
+    "prompt": "bgI",
     "unused": "",
     "candidates": [
       {
         "text": "冰",
-        "comment": "ovia~"
+        "comment": "OvIa~"
       },
       {
         "text": "并",
-        "comment": "ouvv~"
+        "comment": "OuVv~"
       },
       {
         "text": "兵",
-        "comment": "uivi~"
+        "comment": "UiVi~"
       },
       {
         "text": "槟",
-        "comment": "viuo~"
+        "comment": "ViUo~"
       },
       {
         "text": "仌",
-        "comment": "uouo"
+        "comment": "UoUo"
       },
       {
         "text": "仒",
-        "comment": "uooo"
+        "comment": "UoOo"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:bgv{Control+u}": {
+  "sanpin:bgi{Control+q}": {
     "commit": "",
     "buffer": "",
-    "prompt": "bgv",
+    "prompt": "bgI",
     "unused": "",
     "candidates": [
       {
         "text": "冰",
-        "comment": "ovia~ 51B0 CJK"
+        "comment": "OvIa~ 51B0 CJK"
       },
       {
         "text": "并",
-        "comment": "ouvv~ 5E76 CJK"
+        "comment": "OuVv~ 5E76 CJK"
       },
       {
         "text": "兵",
-        "comment": "uivi~ 5175 CJK"
+        "comment": "UiVi~ 5175 CJK"
       },
       {
         "text": "槟",
-        "comment": "viuo~ 69DF CJK"
+        "comment": "ViUo~ 69DF CJK"
       },
       {
         "text": "仌",
-        "comment": "uouo 4ECC CJK"
+        "comment": "UoUo 4ECC CJK"
       },
       {
         "text": "仒",
-        "comment": "uooo 4ED2 CJK"
+        "comment": "UoOo 4ED2 CJK"
       }
     ],
     "selectedIndex": 0
@@ -2397,47 +1797,51 @@
     "candidates": [
       {
         "text": "冰雪",
-        "comment": ""
+        "comment": "调 I₁u₂"
       },
       {
         "text": "白沟泄洪",
-        "comment": ""
+        "comment": "调 I₂a₃"
       },
       {
         "text": "包裹性好",
-        "comment": ""
+        "comment": "调 U₂a₃"
       },
       {
         "text": "不够喜欢",
-        "comment": ""
+        "comment": "调 A₂u₃"
       },
       {
         "text": "不过幸好",
-        "comment": ""
+        "comment": "调 A₂a₃"
       },
       {
         "text": "包裹性和支撑性",
-        "comment": ""
+        "comment": "调 U₂a₃"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:bgxhu": {
+  "sanpin:bgxhi": {
     "commit": "",
     "buffer": "",
-    "prompt": "b g x h?u",
+    "prompt": "b gI x h",
     "unused": "",
     "candidates": [
       {
-        "text": "包裹性好",
-        "comment": ""
+        "text": "白沟泄洪",
+        "comment": "调 A₃"
       },
       {
         "text": "冰雪",
+        "comment": "调 U₂"
+      },
+      {
+        "text": "冰",
         "comment": ""
       },
       {
-        "text": "不过幸好",
+        "text": "兵",
         "comment": ""
       },
       {
@@ -2445,17 +1849,13 @@
         "comment": ""
       },
       {
-        "text": "病",
-        "comment": ""
-      },
-      {
-        "text": "冰",
+        "text": "槟",
         "comment": ""
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:bmms{Control+semicolon}": {
+  "sanpin:bmms{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "bm ms",
@@ -2463,23 +1863,23 @@
     "candidates": [
       {
         "text": "编码",
-        "comment": "📌"
+        "comment": "📌 调 I₁u₂"
       },
       {
         "text": "便骂",
-        "comment": ""
+        "comment": "调 A₁a₂"
       },
       {
         "text": "避免磨损",
-        "comment": ""
+        "comment": "调 U₂v₃"
       },
       {
         "text": "表面磨损",
-        "comment": ""
+        "comment": "调 A₂v₃"
       },
       {
         "text": "吡美莫司",
-        "comment": ""
+        "comment": "调 U₂a₃"
       },
       {
         "text": "变",
@@ -2496,27 +1896,27 @@
     "candidates": [
       {
         "text": "才为",
-        "comment": ""
+        "comment": "调 V₁a₂"
       },
       {
         "text": "财位",
-        "comment": ""
+        "comment": "调 V₁a₂"
       },
       {
         "text": "采薇",
-        "comment": ""
+        "comment": "调 U₁i₂"
       },
       {
         "text": "财委",
-        "comment": ""
+        "comment": "调 V₁u₂"
       },
       {
         "text": "才",
-        "comment": ""
+        "comment": "630: cV"
       },
       {
         "text": "猜",
-        "comment": ""
+        "comment": "630: cI"
       }
     ],
     "selectedIndex": 2
@@ -2529,35 +1929,35 @@
     "candidates": [
       {
         "text": "事实",
-        "comment": ""
+        "comment": "调 A₁v₂ 630: eVo"
       },
       {
         "text": "实施",
-        "comment": ""
+        "comment": "调 V₁i₂"
       },
       {
         "text": "试试",
-        "comment": ""
+        "comment": "调 A₁a₂"
       },
       {
         "text": "实时",
-        "comment": ""
+        "comment": "调 V₁v₂"
       },
       {
         "text": "适时",
-        "comment": ""
+        "comment": "调 A₁v₂"
       },
       {
         "text": "时时",
-        "comment": ""
+        "comment": "调 V₁v₂"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:ekekvu": {
+  "sanpin:ekekui": {
     "commit": "",
     "buffer": "",
-    "prompt": "eku ekv",
+    "prompt": "ekU eki",
     "unused": "",
     "candidates": [
       {
@@ -2587,7 +1987,7 @@
     ],
     "selectedIndex": 0
   },
-  "sanpin:ekekvuekek": {
+  "sanpin:ekekuiekek": {
     "commit": "史诗",
     "buffer": "",
     "prompt": "ek ek",
@@ -2595,93 +1995,27 @@
     "candidates": [
       {
         "text": "史诗",
-        "comment": ""
+        "comment": "调 U₁i₂"
       },
       {
         "text": "事实",
-        "comment": ""
+        "comment": "调 A₁v₂ 630: eVo"
       },
       {
         "text": "实施",
-        "comment": ""
+        "comment": "调 V₁i₂"
       },
       {
         "text": "试试",
-        "comment": ""
+        "comment": "调 A₁a₂"
       },
       {
         "text": "实时",
-        "comment": ""
+        "comment": "调 V₁v₂"
       },
       {
         "text": "适时",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:gc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "g c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "刚才",
-        "comment": "📌"
-      },
-      {
-        "text": "高层",
-        "comment": ""
-      },
-      {
-        "text": "歌词",
-        "comment": ""
-      },
-      {
-        "text": "干脆",
-        "comment": ""
-      },
-      {
-        "text": "过错",
-        "comment": ""
-      },
-      {
-        "text": "个词",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:gc{Control+apostrophe}ljhev {Control+apostrophe}gc": {
-    "commit": "垃圾回收",
-    "buffer": "",
-    "prompt": "g c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "刚才",
-        "comment": "📌"
-      },
-      {
-        "text": "垃圾回收",
-        "comment": "📍"
-      },
-      {
-        "text": "高层",
-        "comment": ""
-      },
-      {
-        "text": "歌词",
-        "comment": ""
-      },
-      {
-        "text": "干脆",
-        "comment": ""
-      },
-      {
-        "text": "过错",
-        "comment": ""
+        "comment": "调 A₁v₂"
       }
     ],
     "selectedIndex": 0
@@ -2719,7 +2053,7 @@
     ],
     "selectedIndex": 0
   },
-  "sanpin:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}": {
+  "sanpin:jmdz{Control+slash}{Down}{Control+slash}{Up}": {
     "commit": "",
     "buffer": "",
     "prompt": "jm dz",
@@ -2727,32 +2061,32 @@
     "candidates": [
       {
         "text": "见到",
-        "comment": "📌"
+        "comment": "📌 调 A₁a₂"
       },
       {
         "text": "剪刀",
-        "comment": "📌"
+        "comment": "📌 调 U₁i₂"
       },
       {
         "text": "捡到",
-        "comment": ""
+        "comment": "调 U₁a₂"
       },
       {
         "text": "减到",
-        "comment": ""
+        "comment": "调 U₁a₂"
       },
       {
         "text": "尖刀",
-        "comment": ""
+        "comment": "调 I₁i₂"
       },
       {
         "text": "剑道",
-        "comment": ""
+        "comment": "调 A₁a₂"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}{Control+bracketright}": {
+  "sanpin:jmdz{Control+slash}{Down}{Control+slash}{Up}{Control+bracketright}": {
     "commit": "",
     "buffer": "",
     "prompt": "jm dz",
@@ -2760,96 +2094,30 @@
     "candidates": [
       {
         "text": "剪刀",
-        "comment": "📌"
+        "comment": "📌 调 U₁i₂"
       },
       {
         "text": "见到",
-        "comment": "📌"
+        "comment": "📌 调 A₁a₂"
       },
       {
         "text": "捡到",
-        "comment": ""
+        "comment": "调 U₁a₂"
       },
       {
         "text": "减到",
-        "comment": ""
+        "comment": "调 U₁a₂"
       },
       {
         "text": "尖刀",
-        "comment": ""
+        "comment": "调 I₁i₂"
       },
       {
         "text": "剑道",
-        "comment": ""
+        "comment": "调 A₁a₂"
       }
     ],
     "selectedIndex": 1
-  },
-  "sanpin:kfc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k f c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "控制层",
-        "comment": ""
-      },
-      {
-        "text": "开封菜",
-        "comment": ""
-      },
-      {
-        "text": "铠装层",
-        "comment": ""
-      },
-      {
-        "text": "看翡翠",
-        "comment": ""
-      },
-      {
-        "text": "看福彩",
-        "comment": ""
-      },
-      {
-        "text": "康复操",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:kfc{Control+apostrophe}fkxqS Vw 50{Control+apostrophe}kfc": {
-    "commit": "疯狂星期四我",
-    "buffer": "",
-    "prompt": "kfc",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "疯狂星期四V我50",
-        "comment": "📍"
-      },
-      {
-        "text": "控制层",
-        "comment": ""
-      },
-      {
-        "text": "开封菜",
-        "comment": ""
-      },
-      {
-        "text": "铠装层",
-        "comment": ""
-      },
-      {
-        "text": "看翡翠",
-        "comment": ""
-      },
-      {
-        "text": "看福彩",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
   },
   "sanpin:o": {
     "commit": "",
@@ -2926,7 +2194,7 @@
     ],
     "selectedIndex": 0
   },
-  "sanpin:uviuoa": {
+  "sanpin:uivuao": {
     "commit": "",
     "buffer": "",
     "prompt": "一丨丿丶乙",
@@ -2953,8 +2221,8 @@
         "comment": "ma3 ma4"
       },
       {
-        "text": "𣎹",
-        "comment": "jiu1"
+        "text": "䢶",
+        "comment": "bang1"
       }
     ],
     "selectedIndex": 0
@@ -2980,93 +2248,93 @@
     "candidates": [
       {
         "text": "熙熙攘攘",
-        "comment": ""
+        "comment": "调 I₂u₃"
       },
       {
         "text": "熙熙融融",
-        "comment": ""
+        "comment": "调 I₂v₃"
       },
       {
         "text": "喧嚣扰攘",
-        "comment": ""
+        "comment": "调 I₂u₃"
       },
       {
         "text": "细细软软",
-        "comment": ""
+        "comment": "调 A₂u₃"
       },
       {
         "text": "纤细柔弱",
-        "comment": ""
+        "comment": "调 A₂v₃"
       },
       {
         "text": "香香软软",
-        "comment": ""
+        "comment": "调 I₂u₃"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:xzi1e": {
+  "sanpin:xzv1e": {
     "commit": "",
     "buffer": "",
-    "prompt": "xzi 部首 [e]",
+    "prompt": "xzV 部 E",
     "unused": "",
     "candidates": [
       {
         "text": "嶅",
-        "comment": "efv 山"
-      },
-      {
-        "text": "囂",
-        "comment": " "
+        "comment": "EfI 山"
       },
       {
         "text": "摮",
-        "comment": "edu 手"
+        "comment": "EdU 手"
       },
       {
         "text": "滶",
-        "comment": "ebu 水"
+        "comment": "EbU 水"
       },
       {
         "text": "磝",
-        "comment": "eki 石"
+        "comment": "EkV 石"
       },
       {
         "text": "磽",
-        "comment": "eki 石"
+        "comment": "EkV 石"
+      },
+      {
+        "text": "礉",
+        "comment": "EkV 石"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:xzivv": {
+  "sanpin:xzvvv": {
     "commit": "",
     "buffer": "",
-    "prompt": "xzi 笔画 [一一]",
+    "prompt": "xzV 笔 一一",
     "unused": "",
     "candidates": [
       {
         "text": "鳌",
-        "comment": "vvivau~"
+        "comment": "VvIvAu~"
       },
       {
         "text": "獒",
-        "comment": "vvivau~"
+        "comment": "VvIvAu~"
       },
       {
         "text": "熬",
-        "comment": "vvivau~"
+        "comment": "VvIvAu~"
       },
       {
         "text": "敖",
-        "comment": "vvivau~"
+        "comment": "VvIvAu~"
       },
       {
         "text": "螯",
-        "comment": "vvivau~"
+        "comment": "VvIvAu~"
       },
       {
         "text": "璈",
-        "comment": "vvivvv~"
+        "comment": "VvIvVv~"
       }
     ],
     "selectedIndex": 0
@@ -3079,32 +2347,32 @@
     "candidates": [
       {
         "text": "因此",
-        "comment": ""
+        "comment": "调 I₁u₂"
       },
       {
         "text": "印次",
-        "comment": ""
+        "comment": "调 A₁a₂"
       },
       {
         "text": "淫词",
-        "comment": ""
+        "comment": "调 V₁v₂"
       },
       {
         "text": "一般参考",
-        "comment": ""
+        "comment": "调 I₂i₃"
       },
       {
         "text": "一般存款",
-        "comment": ""
+        "comment": "调 I₂v₃"
       },
       {
         "text": "一般存款账户",
-        "comment": ""
+        "comment": "调 I₂v₃"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:ybck{Control+semicolon}": {
+  "sanpin:ybck{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "yb ck",
@@ -3112,65 +2380,65 @@
     "candidates": [
       {
         "text": "因此",
-        "comment": "📌"
+        "comment": "📌 调 I₁u₂"
       },
       {
         "text": "印次",
-        "comment": ""
+        "comment": "调 A₁a₂"
       },
       {
         "text": "淫词",
-        "comment": ""
+        "comment": "调 V₁v₂"
       },
       {
         "text": "一般参考",
-        "comment": ""
+        "comment": "调 I₂i₃"
       },
       {
         "text": "一般存款",
-        "comment": ""
+        "comment": "调 I₂v₃"
       },
       {
         "text": "一般存款账户",
-        "comment": ""
+        "comment": "调 I₂v₃"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:ytivi{Down}{Down}{Down}": {
+  "sanpin:ytvvi": {
     "commit": "",
     "buffer": "",
-    "prompt": "yti 笔画 [一丨]",
+    "prompt": "ytV 笔 一丨",
     "unused": "",
     "candidates": [
       {
         "text": "袁",
-        "comment": "viviav~"
+        "comment": "ViViAv~"
       },
       {
         "text": "援",
-        "comment": "vivuoo~"
+        "comment": "ViVuOo~"
       },
       {
         "text": "垣",
-        "comment": "vivvia~"
+        "comment": "ViVvIa~"
       },
       {
         "text": "芫",
-        "comment": "viivvu~"
+        "comment": "ViIvVu~"
       },
       {
         "text": "塬",
-        "comment": "vivvuu~"
+        "comment": "ViVvUu~"
       },
       {
         "text": "橼",
-        "comment": "viuoaa~"
+        "comment": "ViUoAa~"
       }
     ],
-    "selectedIndex": 3
+    "selectedIndex": 0
   },
-  "sanpin:{Control+j}bgxherf": {
+  "sanpin:{Control+b}bgxherf": {
     "commit": "",
     "buffer": "冰雪",
     "prompt": "e r f",
@@ -3178,32 +2446,32 @@
     "candidates": [
       {
         "text": "输入法",
-        "comment": "[630: eou]"
+        "comment": "调 A₂i₁"
       },
       {
         "text": "受让方",
-        "comment": ""
+        "comment": "调 A₂a₁"
       },
       {
         "text": "双人房",
-        "comment": ""
+        "comment": "调 V₂i₁"
       },
       {
         "text": "收入者",
-        "comment": ""
+        "comment": "调 A₂i₁"
       },
       {
         "text": "杀人犯",
-        "comment": ""
+        "comment": "调 V₂i₁"
       },
       {
         "text": "杀人者",
-        "comment": ""
+        "comment": "调 V₂i₁"
       }
     ],
     "selectedIndex": 0
   },
-  "sanpin:{Control+j}bgxherf ": {
+  "sanpin:{Control+b}bgxherf ": {
     "commit": "",
     "buffer": "冰雪输入法",
     "prompt": "",
@@ -3211,7 +2479,7 @@
     "candidates": [],
     "selectedIndex": -1
   },
-  "sanpin:{Control+j}bgxherf  bxerF": {
+  "sanpin:{Control+b}bgxherf  bxerF": {
     "commit": "冰雪输入法",
     "buffer": "",
     "prompt": "b x e r f",
@@ -3219,73 +2487,7 @@
     "candidates": [
       {
         "text": "冰雪输入法",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:{Control+j}dlvlsvixsamr  dlxm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l x m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": ""
-      },
-      {
-        "text": "多线",
-        "comment": ""
-      },
-      {
-        "text": "多嫌",
-        "comment": ""
-      },
-      {
-        "text": "电力项目",
-        "comment": ""
-      },
-      {
-        "text": "道路相目",
-        "comment": ""
-      },
-      {
-        "text": "丢了性命",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sanpin:{Control+j}wju2geatyxb  wgtx": {
-    "commit": "5G通信",
-    "buffer": "",
-    "prompt": "w g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "5G通信",
-        "comment": ""
-      },
-      {
-        "text": "朝贡体系",
-        "comment": ""
-      },
-      {
-        "text": "传给他啊",
-        "comment": ""
-      },
-      {
-        "text": "网格体系",
-        "comment": ""
-      },
-      {
-        "text": "无感通行",
-        "comment": ""
-      },
-      {
-        "text": "五个体系",
-        "comment": ""
+        "comment": "调 A₄u₅"
       }
     ],
     "selectedIndex": 0
@@ -3356,7 +2558,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:biei{Control+u}": {
+  "sipin:biei{Control+q}": {
     "commit": "",
     "buffer": "",
     "prompt": "biei",
@@ -3389,7 +2591,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:bma{Control+semicolon}": {
+  "sipin:bma{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "b ma",
@@ -3587,76 +2789,10 @@
     ],
     "selectedIndex": 2
   },
-  "sipin:dna{Control+semicolon}": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "d na",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "电脑",
-        "comment": "📌"
-      },
-      {
-        "text": "大脑",
-        "comment": ""
-      },
-      {
-        "text": "东南",
-        "comment": ""
-      },
-      {
-        "text": "到那",
-        "comment": ""
-      },
-      {
-        "text": "但那",
-        "comment": ""
-      },
-      {
-        "text": "都难",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sipin:dna{Control+semicolon}{Control+apostrophe}tfhtHS {Control+apostrophe}dna": {
-    "commit": "脱氧核糖核酸",
-    "buffer": "",
-    "prompt": "d na",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "电脑",
-        "comment": "📌"
-      },
-      {
-        "text": "脱氧核糖核酸",
-        "comment": "📍"
-      },
-      {
-        "text": "大脑",
-        "comment": ""
-      },
-      {
-        "text": "东南",
-        "comment": ""
-      },
-      {
-        "text": "到那",
-        "comment": ""
-      },
-      {
-        "text": "但那",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "sipin:fa1s": {
     "commit": "",
     "buffer": "",
-    "prompt": "fa 部首 [s]",
+    "prompt": "fa 部 S",
     "unused": "",
     "candidates": [
       {
@@ -3680,8 +2816,8 @@
         "comment": "siee 王"
       },
       {
-        "text": "墦",
-        "comment": " "
+        "text": "紡",
+        "comment": "sii 纟"
       }
     ],
     "selectedIndex": 0
@@ -3719,7 +2855,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:fc{Control+semicolon}": {
+  "sipin:fc{Control+slash}": {
     "commit": "",
     "buffer": "",
     "prompt": "f c",
@@ -3755,7 +2891,7 @@
   "sipin:fiaooe{Down}{Down}{Down}{Down}{Down}": {
     "commit": "",
     "buffer": "",
-    "prompt": "fiao 笔画 [丶一]",
+    "prompt": "fiao 笔 丶一",
     "unused": "",
     "candidates": [
       {
@@ -3784,39 +2920,6 @@
       }
     ],
     "selectedIndex": 5
-  },
-  "sipin:ggtxio1ue21oo  ggtx": {
-    "commit": "5G通信",
-    "buffer": "",
-    "prompt": "g g t x",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "5G通信",
-        "comment": ""
-      },
-      {
-        "text": "功盖天下",
-        "comment": ""
-      },
-      {
-        "text": "乖乖投降",
-        "comment": ""
-      },
-      {
-        "text": "五个体系",
-        "comment": ""
-      },
-      {
-        "text": "高跟拖鞋",
-        "comment": ""
-      },
-      {
-        "text": "搞怪头像",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
   },
   "sipin:haK": {
     "commit": "好了一好",
@@ -3892,76 +2995,10 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:kfc": {
-    "commit": "",
-    "buffer": "",
-    "prompt": "k f c",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "可以从",
-        "comment": ""
-      },
-      {
-        "text": "渔业村",
-        "comment": ""
-      },
-      {
-        "text": "雨隐村",
-        "comment": ""
-      },
-      {
-        "text": "砍一次",
-        "comment": ""
-      },
-      {
-        "text": "看一次",
-        "comment": ""
-      },
-      {
-        "text": "可隐藏",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
-  "sipin:kfc{Control+apostrophe}fkxqS Vs 50{Control+apostrophe}kfc": {
-    "commit": "疯狂星期四我",
-    "buffer": "",
-    "prompt": "kfc",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "疯狂星期四V我50",
-        "comment": "📍"
-      },
-      {
-        "text": "可以从",
-        "comment": ""
-      },
-      {
-        "text": "渔业村",
-        "comment": ""
-      },
-      {
-        "text": "雨隐村",
-        "comment": ""
-      },
-      {
-        "text": "砍一次",
-        "comment": ""
-      },
-      {
-        "text": "看一次",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "sipin:kooeei{Down}{Down}{Down}": {
     "commit": "",
     "buffer": "",
-    "prompt": "kooe 笔画 [一丨]",
+    "prompt": "kooe 笔 一丨",
     "unused": "",
     "candidates": [
       {
@@ -3991,7 +3028,7 @@
     ],
     "selectedIndex": 3
   },
-  "sipin:kooe{Control+semicolon}{Down}{Control+semicolon}{Up}": {
+  "sipin:kooe{Control+slash}{Down}{Control+slash}{Up}": {
     "commit": "",
     "buffer": "",
     "prompt": "kooe",
@@ -4024,7 +3061,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:kooe{Control+semicolon}{Down}{Control+semicolon}{Up}{Control+bracketright}": {
+  "sipin:kooe{Control+slash}{Down}{Control+slash}{Up}{Control+bracketright}": {
     "commit": "",
     "buffer": "",
     "prompt": "kooe",
@@ -4139,11 +3176,11 @@
     "unused": "",
     "candidates": [
       {
-        "text": "2026年11月06日",
+        "text": "2026年12月16日",
         "comment": ""
       },
       {
-        "text": "2026-11-06",
+        "text": "2026-12-16",
         "comment": ""
       },
       {
@@ -4160,12 +3197,12 @@
     "unused": "",
     "candidates": [
       {
-        "text": "2026年11月06日15时43分39秒",
+        "text": "2026年12月16日13时21分30秒",
         "comment": ""
       },
       {
-        "text": "2026-11-06",
-        "comment": "15:43:39 "
+        "text": "2026-12-16",
+        "comment": "13:21:30 "
       },
       {
         "text": "rs",
@@ -4181,11 +3218,11 @@
     "unused": "",
     "candidates": [
       {
-        "text": "15时43分40秒",
+        "text": "13时21分34秒",
         "comment": ""
       },
       {
-        "text": "15:43:40",
+        "text": "13:21:34",
         "comment": ""
       },
       {
@@ -4297,7 +3334,7 @@
   "sipin:raue1v{Down}": {
     "commit": "",
     "buffer": "",
-    "prompt": "raue 部首 [v]",
+    "prompt": "raue 部 V",
     "unused": "",
     "candidates": [
       {
@@ -4307,10 +3344,6 @@
       {
         "text": "嶅",
         "comment": "vaoi 山"
-      },
-      {
-        "text": "囂",
-        "comment": " "
       },
       {
         "text": "摮",
@@ -4323,6 +3356,10 @@
       {
         "text": "磝",
         "comment": "vie 石"
+      },
+      {
+        "text": "磽",
+        "comment": "vie 石"
       }
     ],
     "selectedIndex": 1
@@ -4330,7 +3367,7 @@
   "sipin:raueee": {
     "commit": "",
     "buffer": "",
-    "prompt": "raue 笔画 [一一]",
+    "prompt": "raue 笔 一一",
     "unused": "",
     "candidates": [
       {
@@ -4726,7 +3763,7 @@
   "sipin:wia1m": {
     "commit": "",
     "buffer": "",
-    "prompt": "wia 部首 [m]",
+    "prompt": "wia 部 M",
     "unused": "",
     "candidates": [
       {
@@ -4746,11 +3783,11 @@
         "comment": "mau 马"
       },
       {
-        "text": "𬃊",
-        "comment": " "
+        "text": "寘",
+        "comment": "muoe 宀"
       },
       {
-        "text": "寘",
+        "text": "實",
         "comment": "muoe 宀"
       }
     ],
@@ -4802,7 +3839,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:{Control+j}bxouivrf": {
+  "sipin:{Control+b}bxouivrf": {
     "commit": "",
     "buffer": "冰雪",
     "prompt": "v r f",
@@ -4835,7 +3872,7 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:{Control+j}bxouivrf ": {
+  "sipin:{Control+b}bxouivrf ": {
     "commit": "",
     "buffer": "冰雪输入法",
     "prompt": "",
@@ -4843,7 +3880,7 @@
     "candidates": [],
     "selectedIndex": -1
   },
-  "sipin:{Control+j}bxouivrf  bxvrF": {
+  "sipin:{Control+b}bxouivrf  bxvrF": {
     "commit": "冰雪输入法",
     "buffer": "",
     "prompt": "b x v r f",
@@ -4876,43 +3913,10 @@
     ],
     "selectedIndex": 0
   },
-  "sipin:{Control+j}doi la sea mee  dlsm": {
-    "commit": "哆啦A梦",
-    "buffer": "",
-    "prompt": "d l s m",
-    "unused": "",
-    "candidates": [
-      {
-        "text": "哆啦A梦",
-        "comment": ""
-      },
-      {
-        "text": "到了外面",
-        "comment": ""
-      },
-      {
-        "text": "点了外卖",
-        "comment": ""
-      },
-      {
-        "text": "大陆网民",
-        "comment": ""
-      },
-      {
-        "text": "达拉斯买家俱乐部",
-        "comment": ""
-      },
-      {
-        "text": "大连湾牡蛎",
-        "comment": ""
-      }
-    ],
-    "selectedIndex": 0
-  },
   "yipin:dj{Release+d}{Release+j}f {Release+f}{Release+space}": {
     "commit": "",
     "buffer": "",
-    "prompt": "yi4 [d]",
+    "prompt": "yi4 d",
     "unused": "",
     "candidates": [
       {
@@ -4937,7 +3941,7 @@
   "yipin:dj{Release+d}{Release+j}k {Release+k}{Release+space}": {
     "commit": "",
     "buffer": "",
-    "prompt": "yi4 [K]",
+    "prompt": "yi4 K",
     "unused": "",
     "candidates": [
       {
@@ -5087,7 +4091,7 @@
     ],
     "selectedIndex": 0
   },
-  "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}": {
+  "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+q}": {
     "commit": "",
     "buffer": "",
     "prompt": "bing1",

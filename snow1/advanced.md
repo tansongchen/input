@@ -2,7 +2,7 @@
 import Window from '../components/Window.vue'
 
 const 输入注解一 = "yipin:sgi{Release+s}{Release+g}{Release+i}";
-const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}";
+const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+q}";
 </script>
 
 # 高级功能
@@ -36,7 +36,7 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}";
 | --- | --- |
 | `jk`、`kl`、`jl`、`j;` | 选择当前项之后的第 1～4 项并确认（横排候选） |
 | `hk`、`hl` | 上一页、下一页 |
-| `jio` | 切换缓冲，再次操作关闭，与 `Control+j` 相同 |
+| `jio` | 切换缓冲，再次操作关闭，与 `Control+b` 相同 |
 | `jkl` | 统计说明与本机各时段统计，命令为 `itj` |
 | `uio` | 各设备分列统计，命令为 `itjf` |
 | `m,.` | 所有设备合并统计，命令为 `itjh` |
@@ -57,7 +57,9 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}";
 
 ## 编辑与切换
 
-`Control` 在键盘上通常标为 `Ctrl` 或 `⌃`。有编码时，可用 `Control+p/n/b/f` 代替上、下、左、右，`Control+a/e` 移到开头或末尾，`Control+h` 退格，`Control+d` 删除，`Control+g` 取消当前输入。本方案的退格按音节删除；选词和翻页的功能并击见上文，`[`、`]` 只用于翻页。
+<!--@include: ../components/shortcuts.md#help-->
+
+<!--@include: ../components/shortcuts.md#editing-->本方案的退格按音节删除；选词和翻页的功能并击见上文，方括号先处理单字追加、重复及以词定字，未接管时用于翻页。
 
 | 操作 | 按键 |
 | --- | --- |
@@ -67,7 +69,7 @@ const 输入注解二 = "yipin:sgi{Release+s}{Release+g}{Release+i}{Control+u}";
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 或并击 `jio` 切换缓冲，再次操作关闭；完整操作见[缓冲造词](./basic#缓冲造词)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+b` 或并击 `jio` 切换缓冲，再次操作关闭；完整操作见[缓冲造词](./basic#缓冲造词)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

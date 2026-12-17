@@ -22,30 +22,24 @@ const 输入定位造词七 = "sipin:tdjkL5ui2i";
 
 const 输入组句造词 = "sipin:jweoa mdjweoia";
 
-const 输入缓冲造词一 = "sipin:{Control+j}bxouivrf";
-const 输入缓冲造词二 = "sipin:{Control+j}bxouivrf ";
-const 输入缓冲造词三 = "sipin:{Control+j}bxouivrf  bxvrF";
+const 输入缓冲造词一 = "sipin:{Control+b}bxouivrf";
+const 输入缓冲造词二 = "sipin:{Control+b}bxouivrf ";
+const 输入缓冲造词三 = "sipin:{Control+b}bxouivrf  bxvrF";
 
-const 输入英数一 = "sipin:ggtxio1ue21oo  ggtx";
-const 输入英数二 = "sipin:{Control+j}doi la sea mee  dlsm";
 
-const 输入固定 = "sipin:bma{Control+semicolon}";
+const 输入固定 = "sipin:bma{Control+slash}";
 const 输入取消固定一 = "sipin:fc";
-const 输入取消固定二 = "sipin:fc{Control+semicolon}";
+const 输入取消固定二 = "sipin:fc{Control+slash}";
 
 const 加词编码 = "kfc";
 const 加词 = "疯狂星期四V我50";
-const 输入加词一 = "sipin:kfc";
-const 输入加词二 = "sipin:kfc{Control+apostrophe}fkxqS Vs 50{Control+apostrophe}kfc";
 
 const 加词冲突编码 = "dna";
 const 加词冲突 = "脱氧核糖核酸";
 const 加词冲突候选 = "电脑";
-const 输入加词冲突一 = "sipin:dna{Control+semicolon}";
-const 输入加词冲突二 = "sipin:dna{Control+semicolon}{Control+apostrophe}tfhtHS {Control+apostrophe}dna";
 
-const 输入后移一 = "sipin:kooe{Control+semicolon}{Down}{Control+semicolon}{Up}";
-const 输入后移二 = "sipin:kooe{Control+semicolon}{Down}{Control+semicolon}{Up}{Control+bracketright}";
+const 输入后移一 = "sipin:kooe{Control+slash}{Down}{Control+slash}{Up}";
+const 输入后移二 = "sipin:kooe{Control+slash}{Down}{Control+slash}{Up}{Control+bracketright}";
 </script>
 
 # 顶功编码

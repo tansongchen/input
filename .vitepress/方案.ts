@@ -7,4 +7,10 @@ export const 方案列表: Record<string, string> = {
   "snow-jiandao": "冰雪键道",
   "snow-qingyun": "冰雪清韵",
   "snow-feihua": "冰雪飞花",
+  "snow-lanpin": "冰雪兰拼",
+  "snow-hepin": "冰雪鹤拼",
+  "snow-landao": "冰雪兰道",
+  "snow-liandao": "冰雪莲道",
+  "snow-hedao": "冰雪鹤道",
+  "snow-huandao": "冰雪鹮道",
 };

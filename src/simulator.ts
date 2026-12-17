@@ -122,7 +122,7 @@ export function 模拟(方案: string, 按键序列: string[]): 候选框状态 
 }
 
 /** 把 rime_api_console 的一段输出解析成候选框状态 */
-function 解析(输出: string[]): 候选框状态 {
+export function 解析(输出: string[]): 候选框状态 {
   const 结果: 候选框状态 = {
     commit: "",
     buffer: "",
@@ -139,7 +139,12 @@ function 解析(输出: string[]): 候选框状态 {
     else if (!metas.some((meta) => 行.startsWith(meta))) 行列.push(行);
   }
   // 第一行是编辑区，其余是候选
-  const [编辑区 = "", ...候选区] = 行列;
+  const 编辑区 = 行列.find(
+    (行) => 行 === "(not composing)" || 行.includes("|"),
+  );
+  if (编辑区 === undefined)
+    throw new Error(`无法定位预编辑文本：\n${输出.join("\n")}`);
+  const 候选区 = 行列.slice(行列.indexOf(编辑区) + 1);
   if (编辑区 !== "(not composing)") {
     const 光标 = 编辑区.indexOf("|");
     结果.unused = 编辑区.slice(光标 + 1);

@@ -1,14 +1,14 @@
 <script setup>
 import Window from '../components/Window.vue'
 
-const 输入注解一 = "sanpin:bgv";
-const 输入注解二 = "sanpin:bgv{Control+u}";
+const 输入注解一 = "sanpin:bgi";
+const 输入注解二 = "sanpin:bgi{Control+q}";
 
 const 输入定字一 = "sanpin:xxrr";
 const 输入定字二 = "sanpin:chww{Down}{Down}";
 
 const 输入反查一 = "sanpin:azhe";
-const 输入反查二 = "sanpin:uviuoa";
+const 输入反查二 = "sanpin:uivuao";
 
 const 输入重复 = "sanpin:wyfj i";
 
@@ -17,9 +17,9 @@ const 输入符号 = "sanpin:ia";
 const 输入脚本一 = "sanpin:o123";
 const 输入脚本二 = "sanpin:o1234*5678";
 
-const 输入辅助码一 = "sanpin:ytivi{Down}{Down}{Down}";
-const 输入辅助码三 = "sanpin:xzivv";
-const 输入辅助码四 = "sanpin:xzi1e";
+const 输入辅助码一 = "sanpin:ytvvi";
+const 输入辅助码三 = "sanpin:xzvvv";
+const 输入辅助码四 = "sanpin:xzv1e";
 </script>
 
 # 高级功能
@@ -31,6 +31,8 @@ const 输入辅助码四 = "sanpin:xzi1e";
 ## 以词定字
 
 <!--@include: ../components/advanced.md#word-to-char-->
+
+合法单字编码后按 `[`，先预览「是→上」连接；没有完整匹配时以普通单字加「是」兜底。空格、回车或选词键确认，下一声母可顶屏；可继续补辅，退格先删连接后的补码，再取消连接并保留原单字编码。静态连接不学习到普通词码。单字候选按 `]` 重复该字并上屏，多字候选仍按上文取首／末字。
 
 ## 反查
 
@@ -51,6 +53,8 @@ const 输入辅助码四 = "sanpin:xzi1e";
 ## 辅助码
 
 ### 笔画辅助码
+
+单字笔画辅助码的横竖撇点折为 `viuoa`；`u` 引导的笔画反查使用 `ivuao`。
 
 <!--@include: ../components/advanced.md#auxiliary-bihua -->
 
@@ -82,7 +86,9 @@ const 输入辅助码四 = "sanpin:xzi1e";
 
 ## 编辑与切换
 
-`Control` 在键盘上通常标为 `Ctrl` 或 `⌃`。有编码时，可用 `Control+p/n/b/f` 代替上、下、左、右，`Control+a/e` 移到开头或末尾，`Control+h` 退格，`Control+d` 删除，`Control+g` 取消当前输入。
+<!--@include: ../components/shortcuts.md#help-->
+
+<!--@include: ../components/shortcuts.md#editing-->
 
 | 操作 | 按键 |
 | --- | --- |
@@ -92,7 +98,7 @@ const 输入辅助码四 = "sanpin:xzi1e";
 | 切换简繁 | `Control+Shift+4` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换「整句／顶功」模式。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「整句／顶功」模式。`Control+b` 切换缓冲开关，分段输入后确认整段时自动退出。也可输入 `o` 并选择「📝 开启缓冲」直接开启。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

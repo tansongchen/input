@@ -2,7 +2,7 @@
 import Window from '../components/Window.vue'
 
 const 输入注解一 = "qingyun:dvme";
-const 输入注解二 = "qingyun:dvme{Control+u}";
+const 输入注解二 = "qingyun:dvme{Control+q}";
 
 const 输入定字一 = "qingyun:xxrr";
 const 输入定字二 = "qingyun:cweI{Down}{Down}{Down}{Down}{Down}";
@@ -42,9 +42,9 @@ const 输入重复 = "qingyun:cfu? `";
 
 ## 拆分与单字模式
 
-按 `Control+t` 切换拆分显示，候选注释中会列出单字的字根拆分，便于核对取码。再次按下恢复隐藏。
+按 `Control+s` 切换拆分显示，候选注释中会列出单字的字根拆分，便于核对取码。再次按下恢复隐藏。
 
-候选位于第一页时，`Shift+Tab` 切换「字词／单字」，可临时过滤多字词，上屏后恢复默认设置；候选位于后续页时，`Shift+Tab` 用于向前翻页。
+有候选时，`Shift+Tab` 临时切换「字词／单字」，上屏后恢复默认设置；向前翻页使用 `Ctrl+M` 或 `PageUp`。
 
 ## Lua 脚本
 
@@ -89,7 +89,9 @@ patch:
 
 ## 编辑与切换
 
-`Control` 在键盘上通常标为 `Ctrl` 或 `⌃`。有编码时，可用 `Control+p/n/b/f` 代替上、下、左、右，`Control+a/e` 移到开头或末尾，`Control+h` 退格，`Control+d` 删除，`Control+g` 取消当前输入。
+<!--@include: ../components/shortcuts.md#help-->
+
+<!--@include: ../components/shortcuts.md#editing-->
 
 | 操作 | 按键 |
 | --- | --- |
@@ -98,7 +100,7 @@ patch:
 | 切换全半角 | `Control+Shift+3` |
 | 切换中西文标点 | `Control+Shift+5` |
 
-在 Rime 方案选单中切换「全息／前缀」模式。本方案简繁通打，不提供简繁转换开关。`Control+j` 切换缓冲开关，分段输入后确认整段时自动退出。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
+在 Rime 方案选单中切换「全息／前缀」模式。本方案简繁通打，不提供简繁转换开关。`Control+b` 切换缓冲开关，分段输入后确认整段时自动退出。固定、加词和移动候选的快捷键见[方案码用户词典](./basic#方案码用户词典)。前端或系统占用组合键时，可通过前端菜单或 Rime 方案选单操作。
 
 ## 方案文件
 

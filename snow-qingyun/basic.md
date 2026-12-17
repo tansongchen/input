@@ -6,27 +6,21 @@ const 输入码长一 = "qingyun:tp.";
 const 输入码长二 = "qingyun:tp.O";
 const 输入码长三 = "qingyun:tp.O tp.";
 
-const 输入缓冲造词一 = "qingyun:{Control+j}bxe? srfa{Down}";
-const 输入缓冲造词二 = "qingyun:{Control+j}bxe? srfa2";
-const 输入缓冲造词三 = "qingyun:{Control+j}bxe? srfa2 bxsrF";
+const 输入缓冲造词一 = "qingyun:{Control+b}bxe? srfa{Down}";
+const 输入缓冲造词二 = "qingyun:{Control+b}bxe? srfa2";
+const 输入缓冲造词三 = "qingyun:{Control+b}bxe? srfa2 bxsrF";
 
-const 输入英数一 = "qingyun:{Control+j}wu2g.2lg lwo  wgtx";
-const 输入英数二 = "qingyun:{Control+j}fjggfnlkma2ppjg  dlmm";
 
-const 输入固定 = "qingyun:bma{Control+semicolon}";
+const 输入固定 = "qingyun:bma{Control+slash}";
 const 输入取消固定一 = "qingyun:fhe";
-const 输入取消固定二 = "qingyun:fhe{Control+semicolon}";
+const 输入取消固定二 = "qingyun:fhe{Control+slash}";
 
 const 加词编码 = "kfc";
 const 加词 = "疯狂星期四V我50";
-const 输入加词一 = "qingyun:kfc";
-const 输入加词二 = "qingyun:kfc{Control+apostrophe}fkxqS Vo50{Control+apostrophe}kfc";
 
 const 加词冲突编码 = "dna";
 const 加词冲突 = "脱氧核糖核酸";
 const 加词冲突候选 = "半";
-const 输入加词冲突一 = "qingyun:dna";
-const 输入加词冲突二 = "qingyun:dna{Control+apostrophe}tyhtHS {Control+apostrophe}dna";
 
 const 输入后移一 = "qingyun:fmje";
 const 输入后移二 = "qingyun:fmje{Control+bracketright}";
@@ -42,10 +36,10 @@ const 输入后移二 = "qingyun:fmje{Control+bracketright}";
 
 | 操作 | 按键 |
 | --- | --- |
-| 确认首选 | 空格 |
+| 确认当前高亮项 | 空格 |
 | 选择第 2～6 项 | `2`、`3`、`8`、`9`、`0` |
-| 下一页、上一页 | `Tab`、翻页后的 `Shift+Tab` |
-| 第一页切换字词／单字 | `Shift+Tab`，上屏后恢复默认 |
+| 下一页、上一页 | `Tab` 或 `Ctrl+,`、`Ctrl+M` 或 `PageUp` |
+| 有候选时切换字词／单字 | `Shift+Tab`，上屏后恢复默认 |
 | 定位第 1～4 个音节末尾 | `1`、`4`、`5`、`6` |
 | 回到最后一个音节末尾 | `7` |
 | 删除编码、取消当前输入 | `BackSpace`、`Escape` |
@@ -125,14 +119,14 @@ const 输入后移二 = "qingyun:fmje{Control+bracketright}";
 
 下图中展示了输入 `ppjgkvnagnpabw_` 再空格即造好「梦泽闲客」，下一次可以用 `mzxk` 输入。
 
-<Window input="qingyun:{Control+j}ppjg" />
-<Window input="qingyun:{Control+j}ppjgkvna" />
-<Window input="qingyun:{Control+j}ppjgkvnagnpa" />
-<Window input="qingyun:{Control+j}ppjgkvnagnpabw" />
+<Window input="qingyun:{Control+b}ppjg" />
+<Window input="qingyun:{Control+b}ppjgkvna" />
+<Window input="qingyun:{Control+b}ppjgkvnagnpa" />
+<Window input="qingyun:{Control+b}ppjgkvnagnpabw" />
 
 造词结果如下：
 
-<Window input="qingyun:{Control+j}ppjgkvnagnpabw  mzxk" />
+<Window input="qingyun:{Control+b}ppjgkvnagnpabw  mzxk" />
 
 除以上方法外，本方案还可以像冰雪拼音系列中的其他方案一样使用选择造词、定位造词、组句造词这三种方法造词。您可以参考[冰雪四拼的相关文档](../snow4/basic.md#自动造词)来进一步了解。
 

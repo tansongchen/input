@@ -9,68 +9,47 @@ const 输入码长一 = "jiandao:ekek";
 const 输入码长二 = "jiandao:ekekio";
 const 输入码长三 = "jiandao:ekekioekek";
 
-const 输入缓冲造词一 = "jiandao:{Control+j}bgxherf";
-const 输入缓冲造词二 = "jiandao:{Control+j}bgxherf ";
-const 输入缓冲造词三 = "jiandao:{Control+j}bgxherf  bxero";
+const 输入缓冲造词一 = "jiandao:{Control+b}bgxherf";
+const 输入缓冲造词二 = "jiandao:{Control+b}bgxherf ";
+const 输入缓冲造词三 = "jiandao:{Control+b}bgxherf  bxerF";
 
-const 输入英数一 = "jiandao:{Control+j}wjv2ge2tyxb  wgtx";
-const 输入英数二 = "jiandao:{Control+j}dlou lso xs2mr  dlxm";
 
-const 输入固定 = "jiandao:bmms{Control+semicolon}";
-const 输入取消固定一 = "jiandao:ybck{Control+semicolon}";
+const 输入固定 = "jiandao:bmms{Control+slash}";
+const 输入取消固定一 = "jiandao:ybck{Control+slash}";
 const 输入取消固定二 = "jiandao:ybck";
 
 const 加词编码 = "kfc";
 const 加词 = "疯狂星期四V我50";
-const 输入加词一 = "jiandao:kfc";
-const 输入加词二 = "jiandao:kfc{Control+apostrophe}fkxqS Vw 50{Control+apostrophe}kfc";
 
 const 加词冲突编码 = "gc";
 const 加词冲突 = "垃圾回收";
 const 加词冲突候选 = "刚才";
-const 输入加词冲突一 = "jiandao:gc";
-const 输入加词冲突二 = "jiandao:gc{Control+apostrophe}ljhev {Control+apostrophe}gc";
-const 输入后移一 = "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}";
-const 输入后移二 = "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon}{Up}{Control+bracketright}";
+const 输入后移一 = "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}";
+const 输入后移二 = "jiandao:jmdz{Control+slash}{Down}{Control+slash}{Up}{Control+bracketright}";
 </script>
 
 # 顶功编码
 
 ## 选词与编辑
 
-本方案每页显示六个候选，使用普通数字键选重：
+本方案每页显示六个候选，空格确认当前高亮项：
 
 | 操作 | 按键 |
 | --- | --- |
-| 确认首选 | 空格或 `1` |
-| 选择第 2～6 项 | `2`～`6` |
+| 确认当前高亮项 | 空格 |
+| 选择第 2～6 项 | `2`、`3`、`8`、`9`、`0` |
 | 下一页、上一页 | `Tab`、翻页后的 `Shift+Tab` |
 | 删除编码、取消当前输入 | `BackSpace`、`Escape` |
 
-本方案没有数字定位键，可以通过下文的选择造词或缓冲造词拆分输入。`[`、`]` 用于以词定字，拆分提示、其他编辑和模式切换见[高级功能](./advanced)。
+多字编码用 `1/4/5/6/7` 定位或推进第 1～4 字位及末尾，也可用 `Ctrl+U/I` 在逻辑字位间移动。可通过下文的选择造词或缓冲造词拆分输入。`[`、`]` 用于以词定字，拆分提示、其他编辑和模式切换见[高级功能](./advanced)。
 
 ## 音节码固态词典
 
 ### 构词规则
 
-冰雪键道的三字及以上词先输入各字声母；四字以上词先输入前四个声母。需要筛选时，可以依次补充每个字的形码首码，也可以只补前缀。例如，「三下五除二」可输入 `sxwjvv`，继续补全为 `sxwjvvvav`：
+单字先输入声韵两码，之后可取本字前四个形辅。二字词先输入「声₁韵₁声₂韵₂」，补辅按第一字、第二字各取一辅；三字词输入三个声母，补辅依次取第二、第三、第一字；四字词输入四个声母，补辅取第二、第四字。二、三、四字词辅序为 `12/231/24`，标准码最多六码。
 
-<Window input="jiandao:sxwjvv"/>
-<Window input="jiandao:sxwjvvvav"/>
-
-「科学发展」和「科学发展观」都可用 `kxfquo` 查询；补上第五字的形码得到 `kxfquoaaa`，就能排除四字词：
-
-<Window input="jiandao:kxfq"/>
-<Window input="jiandao:kxfquoaaa"/>
-
-「中华人民」和「中华人民共和国」同样可逐字补形码，后者的完整形码为 `iiiavui`：
-
-<Window input="jiandao:fhrm"/>
-<Window input="jiandao:fhrmiiiavui"/>
-
-已有四个小写字母后，也可以用大写字母继续输入后续声母。例如，输入 `kxfqG`，「科学发展观」就出现在首选；输入 `fhrmGHG` 可查询「中华人民共和国」。这些大写字母会转成小写声母参与编码，后续仍可补形码。
-
-<Window input="jiandao:kxfqG"/>
+五字及以上词先输入前四字小写声母，再以大写声母续写其余字，最后取倒数第二字、末字各一形辅。例如 `kxfqG` 查询「科学发展观」，`fhrmGHG` 查询「中华人民共和国」。
 
 ### 混合声韵拼写
 
@@ -114,20 +93,19 @@ const 输入后移二 = "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon
 对于「一字加一字得到二字词」这种比较常见的情况提供了另一种造词方式，即选择造词。例如，想打「星猫」一词时已经按词的编码输入了 `xgmz`，发现候选中没有「星猫」这个词；此时不必清空，而是可以补充「星」的形码 `oi` 将其提到首选：
 <Window input="jiandao:xgmz"/>
 <Window input="jiandao:xgmzoi"/>
-空格确认后，再补充「猫」的形码 `ua`：
+空格确认「星」后，再补充「猫」的形码 `ua`，此时「猫」在第 2 候选：
 <Window input="jiandao:xgmzoi ua"/>
-再次空格后，「星猫」上屏，同时也造好了词「星猫」。
-<Window input="jiandao:xgmzoi ua  xgmz"/>
+按 `2` 选择「猫」，确认整段后即可完成「星猫」的造词。
 
 ### 英数混输造词
 
 <!--@include: ../components/basic.md#alnum{,3}-->
 
-- 阿拉伯数字与相应中文数字（零～九）相同
+- 阿拉伯数字作为相应中文数字（零～十）的固定候选别名；先输入汉字的短码，再选择数字
 - 英文字母的音节码规定为
-    - bpmfdtnlgkhjqxzcsrywe 加后缀 `e`，例如 b 的音节码是 `be`
-    - viuoa 的音节码是 `x` 加上对应的韵母：i → `xk`, u → `xj`, o → `xl`, a → `xs`, 而 `v` 因为已经被占用规定为 `xh`
-    - 所有大写字母固定在二码的次选，所有小写字母固定在二​码的三选
+    - 21 个辅音字母使用字母原键加 `c`，例如 b 为 `bc`
+    - 五个元音字母使用 `x` 载体：i → `xl`、u → `xh`、o → `xd`、a → `xw`、v → `xg`
+    - 大写、小写字母分别在二码的第 2、3 项；汉字首选保留原位置
 
 <!--@include: ../components/basic.md#alnum{3,}-->
 
@@ -141,7 +119,11 @@ const 输入后移二 = "jiandao:jmdz{Control+semicolon}{Down}{Control+semicolon
 - 声声简词
 - 630 简词
 
-如果您是从传统的键道方案迁移过来，这些固定词与传统键道方案中对应编码的候选是一致的，方便您继承使用习惯。
+「声辅」为 105 个按本字首形辅分配的单字，「声辅辅」为 525 个二字简词，两类合计 630 个码位；二简词先分配，单字按本读音权重和通用资格独立分配。声声空桶按第二字、第一字各取两辅至六码；标准四码二字词及其补辅保留。
+
+## 四主码词长选择
+
+恰好四个主码、光标在末尾时，`<`（Shift＋逗号）选择四字词首选，`>`（Shift＋句号）优先选择五字及以上词，没有时选择二字词；空格确认当前总首选。大写补韵不计主码，补辅后仍可使用；续写第五字后，`<`／`>` 恢复书名号。
 
 ## 方案码用户词典
 

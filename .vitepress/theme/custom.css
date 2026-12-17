@@ -58,3 +58,36 @@ img[alt^="rime"] {
 .songti-text {
   font-family: "ChaiPUA", "SimSun", "NSimSun", "Songti SC", "STSong", serif;
 }
+
+.snow-keymap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.snow-keymap-grid figure {
+  min-width: 0;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+
+.snow-keymap-grid img {
+  width: 100%;
+}
+
+.snow-keymap-grid figcaption {
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .snow-keymap-grid {
+    gap: 6px;
+  }
+
+  .snow-keymap-grid figure {
+    padding: 4px;
+    font-size: 12px;
+  }
+}
